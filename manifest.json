@@ -1,0 +1,3741 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-11-28T20:33:50.639000+00:00",
+  "license": "CC0-1.0",
+  "totalQuestions": 52009,
+  "questionsWithSiblings": 33923,
+  "similarityThreshold": 0.9,
+  "embeddingModel": "Xenova/bge-small-en-v1.5",
+  "sourceEmbeddingModel": "BAAI/bge-small-en-v1.5",
+  "embeddingDim": 384,
+  "vectorQuantization": "int8",
+  "centroids": {
+    "path": "vectors/topic_centroids.bin",
+    "bytes": 47616,
+    "sha256": "ee572fc03422093e1e5ede60032efcdfb5dbb23af6aff3d4775c52095719302e",
+    "dtype": "float32",
+    "dim": 384,
+    "shardOrder": [
+      "BB_01",
+      "BB_02",
+      "BB_03",
+      "BB_04",
+      "BB_05",
+      "BB_06",
+      "BF_02",
+      "CH_01",
+      "CH_02",
+      "CH_03",
+      "CH_04",
+      "HE_01",
+      "HE_02",
+      "HE_03",
+      "HE_04",
+      "HE_05",
+      "IM_01",
+      "IM_02",
+      "LO_01",
+      "MB_01",
+      "MB_02",
+      "MB_03",
+      "MB_04",
+      "MI_01",
+      "MI_02",
+      "MI_03",
+      "MI_04",
+      "MI_05",
+      "MI_06",
+      "MI_07",
+      "UA_01"
+    ]
+  },
+  "prebuiltCatalog": {
+    "path": "prebuilt_quizzes.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "count": 0
+  },
+  "disciplines": {
+    "BB": {
+      "disciplineCode": "BB",
+      "disciplineName": "Blood Banking",
+      "blueprintWeights": {
+        "MLT": {
+          "track": "MLT",
+          "rawLabel": "MLT: Medical Laboratory Technician",
+          "rawValue": "15\u201320%",
+          "minPct": 15.0,
+          "maxPct": 20.0
+        },
+        "MLS": {
+          "track": "MLS",
+          "rawLabel": "MLS: Medical Laboratory Scientist",
+          "rawValue": "17\u201322%",
+          "minPct": 17.0,
+          "maxPct": 22.0
+        },
+        "Specialist": {
+          "track": "BB/SBB",
+          "rawLabel": "BB/SBB: Scientist / Specialist in Blood Banking",
+          "rawValue": "BB: 15\u201320%, SBB: 10\u201315%",
+          "minPct": 15.0,
+          "maxPct": 20.0
+        }
+      },
+      "totalMappedTopics": 140,
+      "level2Topics": {
+        "Blood Products": {
+          "Donors": [
+            "Qualification",
+            "Processing",
+            "Adverse Reactions",
+            "Special Donations"
+          ],
+          "Processing": [
+            "FDA AABB Requirements",
+            "Testing",
+            "Labeling"
+          ],
+          "Storage": [
+            "Anticoagulants Additives",
+            "Temperature Requirements",
+            "Transportation",
+            "Stored Products",
+            "Expiration"
+          ],
+          "Blood Components": [
+            "Red Blood Cells",
+            "Cryoprecipitated AHF",
+            "Platelets",
+            "Plasma",
+            "Granulocytes",
+            "WBC Reduced Components",
+            "Frozen Deglycerolized RBCs",
+            "Apheresis Products",
+            "Fractionation Products",
+            "Whole Blood",
+            "Washed RBCs",
+            "Rejuvenated RBCs",
+            "Irradiated Components",
+            "Hematopoietic Progenitors"
+          ],
+          "Blood Products": [
+            "Blood Component Quality Control"
+          ]
+        },
+        "Blood Group Systems": {
+          "Genetics": [
+            "Basic",
+            "Molecular",
+            "Blood Group Inheritance"
+          ],
+          "Biochemistry/Antigens": [
+            "ABO",
+            "Lewis",
+            "Rh",
+            "MNS",
+            "P1PK GlobosideP",
+            "Ii",
+            "Kell",
+            "Kidd",
+            "Duffy",
+            "Lutheran",
+            "Other Blood Groups",
+            "High Prevalence Antigens",
+            "Low Prevalence Antigens",
+            "HLA",
+            "Platelet Specific",
+            "Granulocyte Specific"
+          ],
+          "Role of Blood Groups in Transfusion": [
+            "Immunogenicity",
+            "Antigen Prevalence"
+          ]
+        },
+        "Immunology and Physiology": {
+          "Immunology": [
+            "Primary Secondary",
+            "B T cells Macrophages",
+            "Genetics",
+            "Classes Subclasses",
+            "Structure",
+            "Properties",
+            "Principles",
+            "Testing",
+            "Pathway Mechanisms",
+            "Biologic Properties"
+          ],
+          "Physiology and Pathophysiology": [
+            "Circulation Volume",
+            "Composition Function",
+            "Cell Survival",
+            "Cell Metabolism",
+            "Factors Disorders",
+            "PLT Functions Disorders",
+            "Pathophysiology",
+            "Detection",
+            "Treatment",
+            "Prevention",
+            "Anemia",
+            "Thrombocytopenia",
+            "Neutropenia",
+            "Solid Organ",
+            "HPC"
+          ]
+        },
+        "Serologic and Molecular Testing": {
+          "Routine Tests": [
+            "Blood Grouping",
+            "Antibody Detection",
+            "Crossmatch",
+            "Ab ID Significance",
+            "DAT"
+          ],
+          "Reagents": [
+            "Antiglobulin Sera",
+            "Blood Grouping Sera",
+            "Reagent RBCs"
+          ],
+          "Special Tests and Reagents": [
+            "Enzymes",
+            "Enhancement Media",
+            "Lectins",
+            "Adsorptions",
+            "Elutions",
+            "Titrations",
+            "Cell Separations",
+            "ELISA",
+            "Molecular Techniques",
+            "Neutralization",
+            "Thiol Reagents",
+            "Immunofluorescence",
+            "Solid Phase",
+            "Column Agglutination",
+            "Chloroquine Diphosphate",
+            "EDTA Glycine Acid"
+          ],
+          "Leukocyte/Platelet Testing": [
+            "Cytotoxicity",
+            "Platelet Testing"
+          ],
+          "Quality Assurance": [
+            "Blood Samples",
+            "Reagents",
+            "Test Procedures"
+          ]
+        },
+        "Transfusion Practice": {
+          "Transfusion Practice": [
+            "Indications for Transfusion",
+            "Component Therapy",
+            "Apheresis and Extracorporeal Circulation",
+            "Blood Administration and Patient Blood Management"
+          ],
+          "Adverse Effects of Transfusion": [
+            "Immunologic",
+            "Nonimmunologic",
+            "TTDs"
+          ]
+        },
+        "Laboratory Operations": {
+          "Quality Assessment/Troubleshooting": [
+            "Preanalytical Analytical Postanalytical",
+            "Quality Control",
+            "Regulation"
+          ],
+          "Safety": [
+            "Prevention of Infection",
+            "Use of PPE",
+            "Safe Work Practices",
+            "Safety Data Sheets",
+            "Emergency Procedures"
+          ],
+          "Laboratory Operations": [
+            "Laboratory Mathematics"
+          ],
+          "Instrumentation": [
+            "Microscope",
+            "Centrifuge",
+            "Cell Washer",
+            "Irradiator",
+            "Automated Analyzers"
+          ],
+          "Laboratory Administration": [
+            "Budgets",
+            "Capital Equipment Acquisition",
+            "Cost Analysis Reimbursement",
+            "Purchasing Inventory",
+            "Customer Service",
+            "Facility Management",
+            "Information Technology",
+            "Data Management",
+            "Test Verification Validation",
+            "Staffing Productivity",
+            "Performance Standards",
+            "Counseling Disciplinary Action Conflict Resolution",
+            "Education Training",
+            "Continuous Quality Improvement",
+            "Individualized Quality Control Plan",
+            "Risk Management Medical Legal Issues",
+            "Tissue Management Storage Distribution"
+          ]
+        }
+      }
+    },
+    "BF": {
+      "disciplineCode": "BF",
+      "disciplineName": "Body Fluids",
+      "blueprintWeights": {
+        "MLT": {
+          "track": "MLT",
+          "rawLabel": "MLT: Medical Laboratory Technician",
+          "rawValue": "3\u20135%",
+          "minPct": 3.0,
+          "maxPct": 5.0
+        },
+        "MLS": {
+          "track": "MLS",
+          "rawLabel": "MLS: Medical Laboratory Scientist",
+          "rawValue": "3\u20135%",
+          "minPct": 3.0,
+          "maxPct": 5.0
+        }
+      },
+      "totalMappedTopics": 49,
+      "level2Topics": {
+        "Cerebrospinal": {
+          "Cerebrospinal": [
+            "Physiology",
+            "Collection Handling",
+            "Physical Testing",
+            "Chemical Testing",
+            "Microscopic Analysis",
+            "Disease States"
+          ]
+        },
+        "Serous": {
+          "Serous": [
+            "Physiology",
+            "Transudate vs Exudate",
+            "Collection Handling",
+            "Physical Testing",
+            "Chemical Testing",
+            "Microscopic Analysis",
+            "Disease States"
+          ]
+        },
+        "Synovial": {
+          "Synovial": [
+            "Physiology",
+            "Collection Handling",
+            "Physical Testing",
+            "Chemical Testing",
+            "Microscopic Analysis",
+            "Disease States"
+          ]
+        },
+        "BAL": {
+          "BAL": [
+            "Physiology",
+            "Collection Handling",
+            "Physical Testing",
+            "Chemical Testing",
+            "Microscopic Analysis",
+            "Disease States"
+          ]
+        },
+        "Semen": {
+          "Semen": [
+            "Physiology",
+            "Collection Handling",
+            "Physical Testing",
+            "Chemical Testing",
+            "Microscopic Analysis",
+            "Disease States"
+          ]
+        },
+        "Amniotic": {
+          "Amniotic": [
+            "Physiology",
+            "Collection Handling",
+            "Physical Testing",
+            "Chemical Testing",
+            "Microscopic Analysis",
+            "Disease States"
+          ]
+        },
+        "Feces": {
+          "Feces": [
+            "Physiology",
+            "Collection Handling",
+            "Physical Testing",
+            "Chemical Testing",
+            "Microscopic Analysis",
+            "Disease States"
+          ]
+        },
+        "Vaginal Secretions": {
+          "Vaginal Secretions": [
+            "Physiology",
+            "Collection Handling",
+            "Physical Testing",
+            "Chemical Testing",
+            "Microscopic Analysis",
+            "Disease States"
+          ]
+        }
+      }
+    },
+    "CH": {
+      "disciplineCode": "CH",
+      "disciplineName": "Clinical Chemistry",
+      "blueprintWeights": {
+        "MLT": {
+          "track": "MLT",
+          "rawLabel": "MLT: Medical Laboratory Technician",
+          "rawValue": "20\u201325%",
+          "minPct": 20.0,
+          "maxPct": 25.0
+        },
+        "MLS": {
+          "track": "MLS",
+          "rawLabel": "MLS: Medical Laboratory Scientist",
+          "rawValue": "17\u201322%",
+          "minPct": 17.0,
+          "maxPct": 22.0
+        },
+        "Specialist": {
+          "track": "C/SC",
+          "rawLabel": "C/SC: Scientist / Specialist in Chemistry",
+          "rawValue": "15\u201325%",
+          "minPct": 15.0,
+          "maxPct": 25.0
+        }
+      },
+      "totalMappedTopics": 93,
+      "level2Topics": {
+        "General Chemistry": {
+          "Carbohydrates": [
+            "Metabolic",
+            "Physiology",
+            "Properties",
+            "Principles",
+            "Special Precautions",
+            "Tolerance Testing",
+            "Glycated Proteins",
+            "Result Interpretation",
+            "Disease Correlation"
+          ],
+          "Lipids": [
+            "Metabolic",
+            "Physiology",
+            "Properties",
+            "Principles",
+            "Special Precautions",
+            "Result Interpretation",
+            "Disease Correlation"
+          ],
+          "Heme Derivatives": [
+            "Metabolic",
+            "Physiology",
+            "Properties",
+            "Principles",
+            "Special Precautions",
+            "Result Interpretation",
+            "Disease Correlation"
+          ]
+        },
+        "Proteins and Enzymes": {
+          "Enzymes": [
+            "Metabolic",
+            "Physiology",
+            "Properties",
+            "Principles",
+            "Special Precautions",
+            "Result Interpretation",
+            "Disease Correlation"
+          ],
+          "Proteins and Other Nitrogen-Containing Compounds": [
+            "Metabolic",
+            "Physiology",
+            "Properties",
+            "Principles",
+            "Special Precautions",
+            "Clearances",
+            "Result Interpretation",
+            "Disease Correlation"
+          ]
+        },
+        "Acid-Base, Blood Gases, and Electrolytes": {
+          "Acid-Base Determinations (Including Blood Gases)": [
+            "Henderson Hasselbach",
+            "pH and Hsup sup",
+            "COsub2 sub Osub2 sub Transport",
+            "Physiology",
+            "Principles",
+            "Precautions",
+            "Result Interpretation",
+            "Disease Correlation"
+          ],
+          "Electrolytes": [
+            "Na K Cl COsub2 sub HCOsub3 subsup sup",
+            "Ca Mg P Fe TIBC",
+            "Trace Elements",
+            "Physiology",
+            "Principles",
+            "Precautions",
+            "Calculations",
+            "Result Interpretation",
+            "Disease Correlation"
+          ]
+        },
+        "Special Chemistry": {
+          "Endocrinology": [
+            "Metabolic",
+            "Physiology",
+            "Action Mechanism",
+            "Properties",
+            "Principles",
+            "Precautions",
+            "Stimulation Suppression",
+            "Result Interpretation",
+            "Disease Correlation"
+          ],
+          "Vitamins and Nutrition": [
+            "Metabolic",
+            "Physiology",
+            "Properties",
+            "Principles",
+            "Precautions",
+            "Result Interpretation",
+            "Disease Correlation"
+          ],
+          "Therapeutic Drug Monitoring": [
+            "Therapeutic States",
+            "Toxic States",
+            "Metabolism Excretion",
+            "Aminoglycosides",
+            "Cardioactive",
+            "Anticonvulsants",
+            "Antidepressants",
+            "Immunosuppressants",
+            "Principles",
+            "Precautions",
+            "Result Interpretation",
+            "Disease Correlation"
+          ],
+          "Toxicology": [
+            "Toxic Effects",
+            "Metabolism Excretion",
+            "Alcohols",
+            "Heavy Metals",
+            "Analgesics",
+            "Drugs of Abuse",
+            "Principles",
+            "Precautions",
+            "Result Interpretation",
+            "Disease Correlation"
+          ]
+        }
+      }
+    },
+    "HE": {
+      "disciplineCode": "HE",
+      "disciplineName": "Hematology",
+      "blueprintWeights": {
+        "MLT": {
+          "track": "MLT",
+          "rawLabel": "MLT: Medical Laboratory Technician",
+          "rawValue": "20\u201325%",
+          "minPct": 20.0,
+          "maxPct": 25.0
+        },
+        "MLS": {
+          "track": "MLS",
+          "rawLabel": "MLS: Medical Laboratory Scientist",
+          "rawValue": "17\u201322%",
+          "minPct": 17.0,
+          "maxPct": 22.0
+        },
+        "Specialist": {
+          "track": "H/SH",
+          "rawLabel": "H/SH: Scientist / Specialist in Hematology",
+          "rawValue": "10\u201325%",
+          "minPct": 10.0,
+          "maxPct": 25.0
+        }
+      },
+      "totalMappedTopics": 139,
+      "level2Topics": {
+        "Hematology Physiology": {
+          "Production": [
+            "Erythrocytes",
+            "Leukocytes",
+            "Platelets",
+            "Body Fluids"
+          ],
+          "Destruction": [
+            "Erythrocytes",
+            "Leukocytes",
+            "Platelets",
+            "Body Fluids"
+          ],
+          "Function": [
+            "Erythrocytes",
+            "Leukocytes",
+            "Platelets",
+            "Body Fluids"
+          ]
+        },
+        "Hematology Disease States": {
+          "Erythrocytes": [
+            "Microcytic",
+            "Iron Deficiency",
+            "Chronic Disease",
+            "Thalassemias",
+            "Sideroblastic",
+            "Porphyria",
+            "Normocytic",
+            "Hereditary Hemolytic",
+            "Acquired Hemolytic",
+            "Hypoproliferative",
+            "Acute Hemorrhage",
+            "Macrocytic",
+            "Megaloblastic",
+            "Nonmegaloblastic",
+            "Hemoglobinopathies",
+            "Erythrocytosis"
+          ],
+          "Leukocytes (WHO classification)": [
+            "Myeloid",
+            "Lymphoid",
+            "AML",
+            "Myelodysplastic",
+            "Myeloproliferative",
+            "Acute Lymphoid",
+            "Chronic B Cell",
+            "Chronic T Cell",
+            "Plasma Cell",
+            "Hereditary"
+          ],
+          "Platelets": [
+            "Thrombocytopenia",
+            "Destruction",
+            "Production",
+            "Pseudo",
+            "Thrombocytosis",
+            "von Willebrand",
+            "Bernard Soulier",
+            "Glanzmann"
+          ]
+        },
+        "Hematology Laboratory Testing": {
+          "Cell Counts": [
+            "Manual",
+            "Automated",
+            "Retics"
+          ],
+          "Differentials and Morphology Evaluation": [
+            "Cell Types",
+            "Body Fluids"
+          ],
+          "Hemoglobin": [
+            "Quantitative",
+            "Electrophoresis",
+            "HPLC",
+            "Sickle Solubility"
+          ],
+          "Hematocrit": [
+            "Hematocrit"
+          ],
+          "Indices": [
+            "Indices"
+          ],
+          "Hemolytic Indicators": [
+            "Hemolysis"
+          ],
+          "Special Stains": [
+            "ESR",
+            "G6PD",
+            "Heinz Body"
+          ],
+          "Other Studies": [
+            "Special Stains"
+          ],
+          "Flow Cytometry Immunophenotyping": [
+            "Leukemia",
+            "Lymphoma",
+            "Lymphocyte Subsets",
+            "PNH"
+          ],
+          "Molecular and Cytogenetic Testing": [
+            "Recurring Abnormalities",
+            "BCR ABL1",
+            "JAK2"
+          ]
+        },
+        "Hemostasis": {
+          "Physiology": [
+            "Coagulation Pathways",
+            "Fibrinolytic Pathways",
+            "Vascular System"
+          ],
+          "Disease States": [
+            "Hereditary",
+            "Acquired",
+            "Inhibitors",
+            "Fibrinolytic",
+            "Thrombophilia",
+            "DIC"
+          ],
+          "Laboratory Determinations": [
+            "PT INR",
+            "APTT",
+            "Fibrinogen",
+            "D dimer",
+            "Thrombin Time",
+            "Mixing Studies",
+            "Factor Assays",
+            "Inhibitor Assays",
+            "von Willebrand Assays",
+            "Platelet Function",
+            "Platelet Aggregation",
+            "Thromboelastography",
+            "Hypercoagulability",
+            "Assays",
+            "Antiphospholipids",
+            "Protein C",
+            "Protein S",
+            "Molecular",
+            "FV Leiden",
+            "PT 20210",
+            "Anti Xa",
+            "Thrombin Inhibitors",
+            "Heparin Neutralization"
+          ]
+        },
+        "Laboratory Operations": {
+          "Quality Assessment/Troubleshooting": [
+            "Preanalytical Analytical Postanalytical",
+            "Quality Control",
+            "Point of Care Testing",
+            "Regulation"
+          ],
+          "Safety": [
+            "Prevention of Infection",
+            "Use of PPE",
+            "Safe Work Practices",
+            "Safety Data Sheets",
+            "Emergency Procedures",
+            "Packaging Transportation"
+          ],
+          "Laboratory Mathematics": [
+            "Concentration Volume Dilutions",
+            "Molarity Normality",
+            "Standard Curves",
+            "Mean Median Mode CIs",
+            "Sensitivity Specificity Predictive Value"
+          ],
+          "Instrumentation": [
+            "Microscopes",
+            "Cell Counters",
+            "Histograms",
+            "Digital Imaging",
+            "Scatter Plots",
+            "Coagulation Analyzers",
+            "Point of Care Analyzers",
+            "Centrifuges"
+          ],
+          "Laboratory Administration": [
+            "Budgets",
+            "Capital Equipment Acquisition",
+            "Cost Analysis Reimbursement",
+            "Purchasing Inventory",
+            "Customer Service",
+            "Facility Management",
+            "Information Technology",
+            "Data Management",
+            "Test Verification Validation",
+            "Staffing Productivity",
+            "Performance Standards",
+            "Counseling Discipline Conflict Resolution",
+            "Continuous Quality Improvement",
+            "Individualized Quality Control Plan",
+            "Risk Management Medical Legal Issues"
+          ]
+        }
+      }
+    },
+    "IM": {
+      "disciplineCode": "IM",
+      "disciplineName": "Clinical Immunology",
+      "blueprintWeights": {
+        "MLT": {
+          "track": "MLT",
+          "rawLabel": "MLT: Medical Laboratory Technician",
+          "rawValue": "5\u201310%",
+          "minPct": 5.0,
+          "maxPct": 10.0
+        },
+        "MLS": {
+          "track": "MLS",
+          "rawLabel": "MLS: Medical Laboratory Scientist",
+          "rawValue": "5\u201310%",
+          "minPct": 5.0,
+          "maxPct": 10.0
+        }
+      },
+      "totalMappedTopics": 35,
+      "level2Topics": {
+        "Principles of Immunology": {
+          "Immune System Physiology": [
+            "Primary Secondary Response",
+            "Macrophages B T Cells",
+            "Genetics"
+          ],
+          "Immunoglobulins": [
+            "Classes Subclasses",
+            "Structure",
+            "Biologic Physical Properties"
+          ],
+          "Antigen-Antibody Interactions": [
+            "Principles",
+            "Methods",
+            "Testing"
+          ],
+          "Complement": [
+            "Pathway Mechanisms",
+            "Biologic Properties"
+          ]
+        },
+        "Diseases of the Immune System": {
+          "Autoimmunity": [
+            "Systemic",
+            "Organ Specific"
+          ],
+          "Hypersensitivity": [
+            "I II III IV"
+          ],
+          "Immunoproliferative Diseases": [
+            "Monoclonal Gammopathies"
+          ],
+          "Immunodeficiency": [
+            "Hereditary",
+            "Acquired"
+          ]
+        },
+        "Transplantation": {
+          "Transplantation": [
+            "Graft-versus-Host Disease",
+            "HLA Typing",
+            "Tumor Immunology"
+          ]
+        },
+        "Infectious Disease Serology": {
+          "Infectious Disease Serology": [
+            "Clinical Significance and Epidemiology of Viral Pathogens",
+            "Stages of Infection of Treponema pallidum and Borrelia burgdorferi",
+            "Tuberculosis Infection"
+          ]
+        },
+        "Serologic Procedures": {
+          "Serologic Procedures": [
+            "ANA",
+            "Thyroid Antibodies",
+            "Rheumatoid Factor",
+            "Labeled Immunoassays",
+            "Nontreponemal Syphilis Testing",
+            "Treponemal Syphilis Testing",
+            "Cytokine Testing",
+            "Immunofluorescence"
+          ]
+        },
+        "Test Results": {
+          "Test Results": [
+            "Interpretation",
+            "Confirmatory Testing",
+            "Disease State Correlation"
+          ]
+        }
+      }
+    },
+    "LO": {
+      "disciplineCode": "LO",
+      "disciplineName": "Laboratory Operations",
+      "blueprintWeights": {
+        "MLT": {
+          "track": "MLT",
+          "rawLabel": "MLT: Medical Laboratory Technician",
+          "rawValue": "5\u201310%",
+          "minPct": 5.0,
+          "maxPct": 10.0
+        },
+        "MLS": {
+          "track": "MLS",
+          "rawLabel": "MLS: Medical Laboratory Scientist",
+          "rawValue": "5\u201310%",
+          "minPct": 5.0,
+          "maxPct": 10.0
+        },
+        "Specialist": {
+          "track": "Specialist",
+          "rawLabel": "Specialist: Specialist in Laboratory Operations",
+          "rawValue": "15\u201320%",
+          "minPct": 15.0,
+          "maxPct": 20.0
+        }
+      },
+      "totalMappedTopics": 28,
+      "level2Topics": {
+        "Quality Assessment/Troubleshooting": {
+          "Quality Assessment/Troubleshooting": [
+            "Quality Control",
+            "Point of Care Testing",
+            "Compliance",
+            "Regulation"
+          ]
+        },
+        "Safety": {
+          "Programs/Practices": [
+            "Infection Prevention",
+            "Use of PPE",
+            "Safe Work Practices",
+            "Packaging Transportation",
+            "Safety Data Sheets"
+          ],
+          "Safety": [
+            "Emergency Procedures"
+          ]
+        },
+        "Laboratory Mathematics": {
+          "Laboratory Mathematics": [
+            "Molarity Normality",
+            "Standard Curves",
+            "Mean Median Mode Confidence Intervals",
+            "Sensitivity Specificity Predictive Values"
+          ]
+        },
+        "Manual/Automated Methodology and Instrumentation": {
+          "Manual/Automated Methodology and Instrumentation": [
+            "Spectrophotometry Photometry",
+            "Mass Spectrometry",
+            "Osmometry",
+            "Electrophoresis",
+            "Chromatography",
+            "Electrochemistry",
+            "Fluorometry",
+            "Nephelometry",
+            "Flow Cytometry",
+            "Molecular Methods",
+            "Automated Microbiology Processors",
+            "Hematology Instrumentation"
+          ]
+        },
+        "Basic Management Principles": {
+          "Basic Management Principles": [
+            "Principles"
+          ]
+        },
+        "Education Principles": {
+          "Education Principles": [
+            "Principles"
+          ]
+        }
+      }
+    },
+    "MB": {
+      "disciplineCode": "MB",
+      "disciplineName": "Molecular Biology",
+      "blueprintWeights": {
+        "MLT": {
+          "track": "MLT",
+          "rawLabel": "MLT: Medical Laboratory Technician",
+          "rawValue": "Molecular Section",
+          "minPct": null,
+          "maxPct": null
+        },
+        "MLS": {
+          "track": "MLS",
+          "rawLabel": "MLS: Medical Laboratory Scientist",
+          "rawValue": "Molecular Section",
+          "minPct": null,
+          "maxPct": null
+        },
+        "Specialist": {
+          "track": "MB/SMB",
+          "rawLabel": "MB/SMB: Technologist / Specialist in Molecular Biology",
+          "rawValue": "20\u201335%",
+          "minPct": 20.0,
+          "maxPct": 35.0
+        }
+      },
+      "totalMappedTopics": 93,
+      "level2Topics": {
+        "Molecular Science": {
+          "Nucleic Acid Chemistry": [
+            "Sugars",
+            "Bases",
+            "Chemical Structure",
+            "Associated Proteins",
+            "Mutations unnumbered"
+          ],
+          "Basic Molecular Theory": [
+            "Replication",
+            "Transcription",
+            "Exons Introns Splicing",
+            "Translation",
+            "Chromosome Structure",
+            "Extrachromosomal Structure",
+            "Protein Structure"
+          ],
+          "Biochemical Reagents": [
+            "DNA",
+            "RNA",
+            "Endo Exonucleases",
+            "Reverse Rranscriptase",
+            "DNA Ligase",
+            "Assay Development"
+          ],
+          "Genetics": [
+            "Human",
+            "Microbial"
+          ]
+        },
+        "Molecular Techniques": {
+          "Nucleic Acid Isolation": [
+            "Automated Methods",
+            "Manual Methods"
+          ],
+          "Separation and Detection": [
+            "Gel",
+            "Capillary",
+            "Blotting Probing",
+            "Probe Hybridization",
+            "Nucleic Acid Purification",
+            "Probe Structure"
+          ],
+          "Nucleic Acid Amplification": [
+            "Oligonucleotides",
+            "Reaction Optimization",
+            "PCR Variations",
+            "Other"
+          ],
+          "Sequencing": [
+            "Sanger",
+            "Next Generation",
+            "Other",
+            "Bioinformatics"
+          ],
+          "Other Techniques": [
+            "Melt Curve Analysis",
+            "Nucleic Acid Labeling",
+            "In Situ Hybridization ISH",
+            "Restriction Fragment Length Polymorphism RFLP",
+            "Epigenetic Modification Detection",
+            "Array Technology",
+            "Multiplex Ligation Dependent Probe Amplification MLPA",
+            "Mass Spectrometry",
+            "Multi Locus Sequence Typing MLST"
+          ]
+        },
+        "Applications of Molecular Testing": {
+          "Infectious Disease": [
+            "Qualitative Analysis",
+            "Quantitative Analysis",
+            "Genotypic Characterization"
+          ],
+          "Oncology": [
+            "Leukemias Lymphomas",
+            "Solid Tumors",
+            "Hereditary Cancer Syndromes"
+          ],
+          "Genetics": [
+            "Hemoglobinopathies",
+            "Coagulopathies",
+            "Trinucleotide Repeat Disorders",
+            "Single Gene Disorders",
+            "Epigenetic Disorders",
+            "Mitochondrial Disorders"
+          ],
+          "Other": [
+            "Histocompatibility",
+            "Genetic Identity",
+            "Engraftment",
+            "Pharmacogenomics"
+          ]
+        },
+        "Laboratory Operations": {
+          "Contamination": [
+            "Prevention",
+            "Monitoring Detection",
+            "Elimination"
+          ],
+          "Quality Assurance": [
+            "Specimen Evaluation",
+            "Nucleic Acid Evaluation",
+            "Reagents",
+            "Assays",
+            "Assay Troubleshooting",
+            "Result Calculation Interpretation Reporting",
+            "Assay Controls",
+            "Proficiency Testing",
+            "Equipment Instrumentation"
+          ],
+          "Guidelines and Regulations": [
+            "Test System Categories",
+            "Regulations Standards"
+          ],
+          "Personnel": [
+            "Continuing Education",
+            "Competency"
+          ],
+          "Safety": [
+            "Biological",
+            "Chemical"
+          ],
+          "Laboratory Administration": [
+            "Budgets",
+            "Capital Equipment",
+            "Cost Analysis Reimbursement",
+            "Purchasing Inventory",
+            "Laboratory Information System",
+            "Facilities Management",
+            "Intra Interdepartmental Relations",
+            "Motivation",
+            "Staffing Productivity",
+            "Counseling Disciplinary Action",
+            "Advanced Statistical Analysis",
+            "Assay Method Instrument Selection",
+            "Assay Validation Verification",
+            "Quantitative Calculations"
+          ]
+        }
+      }
+    },
+    "MI": {
+      "disciplineCode": "MI",
+      "disciplineName": "Clinical Microbiology",
+      "blueprintWeights": {
+        "MLT": {
+          "track": "MLT",
+          "rawLabel": "MLT: Medical Laboratory Technician",
+          "rawValue": "15\u201320%",
+          "minPct": 15.0,
+          "maxPct": 20.0
+        },
+        "MLS": {
+          "track": "MLS",
+          "rawLabel": "MLS: Medical Laboratory Scientist",
+          "rawValue": "17\u201322%",
+          "minPct": 17.0,
+          "maxPct": 22.0
+        },
+        "Specialist": {
+          "track": "M/SM",
+          "rawLabel": "M/SM: Technologist / Specialist in Microbiology",
+          "rawValue": "M: 45\u201355%, SM: 30\u201340%",
+          "minPct": 45.0,
+          "maxPct": 55.0
+        }
+      },
+      "totalMappedTopics": 173,
+      "level2Topics": {
+        "Preanalytic Procedures": {
+          "Specimen Collection and Transport": [
+            "Patient ID Labeling",
+            "Sterile Technique",
+            "Blood Culture",
+            "Sites with Flora",
+            "Transport Devices",
+            "Atmosphere",
+            "Time Temperature"
+          ],
+          "Specimen Processing": [
+            "Prioritization Rejection",
+            "Biosafety Cabinet PPE",
+            "Concentration",
+            "Digestion Decontamination",
+            "Cross Contamination",
+            "Sterile Technique",
+            "Tissue Homogenization",
+            "DNA RNA extraction",
+            "Types",
+            "Components",
+            "Application Use",
+            "Selection",
+            "Fastidious Species",
+            "Mycobacteria Fungi",
+            "Quantitative",
+            "Semiquantitative",
+            "Automated Plating",
+            "Incubation Conditions",
+            "Slide Preparation"
+          ],
+          "Stains": [
+            "Gram",
+            "Acid Fast",
+            "Modified Acid Fast",
+            "KOH Calcofluor White",
+            "Trichrome",
+            "Giemsa",
+            "Acridine Orange",
+            "Modified Trichrome"
+          ]
+        },
+        "Analytic Procedures for Bacteriology": {
+          "Blood and Bone Marrow": [
+            "Sample Sources",
+            "Continuous Monitoring",
+            "Rapid ID Methods",
+            "Skin Flora",
+            "Colony Morphology ID",
+            "Agents of Endocarditis",
+            "Agents of Bone Marrow",
+            "Organism Pathogenicity"
+          ],
+          "Cerebrospinal Fluid": [
+            "Sample Sources",
+            "Colony Morphology ID",
+            "Agents of Shunt",
+            "Laboratory Results",
+            "Antigens Molecular",
+            "Organism Pathogenicity"
+          ],
+          "Body Fluids from Normally Sterile Sites": [
+            "Sample Sources",
+            "Indigenous Surface Organisms",
+            "Colony Morphology ID",
+            "Molecular Methods",
+            "Organism Pathogenicity"
+          ],
+          "Lower Respiratory": [
+            "Sample Sources",
+            "Quantitative Reporting",
+            "Oral Flora",
+            "Community Associated",
+            "Healthcare Associated",
+            "Cystic Fibrosis",
+            "Molecular Methods",
+            "Organism Pathogenicity"
+          ],
+          "Upper Respiratory": [
+            "Sample Sources",
+            "Indigenous Flora",
+            "Pharyngitis",
+            "Otitis Media Sinusitis",
+            "Molecular Methods",
+            "Organism Pathogenicity"
+          ],
+          "Gastrointestinal": [
+            "Colony Morphology ID",
+            "Molecular Methods",
+            "Serotyping",
+            "Organism Pathogenicity",
+            "H pylori Detection"
+          ],
+          "Skin, Soft Tissue, and Bone": [
+            "Sample Sources",
+            "Indigenous Flora",
+            "Skin",
+            "Soft Tissue",
+            "Bone",
+            "Bite Wound",
+            "Zoonotic",
+            "Organism Pathogenicity"
+          ],
+          "Genital Tract": [
+            "Sample Sources",
+            "Indigenous Organisms",
+            "Vaginitis",
+            "Culture Molecular",
+            "Organism Pathogenicity"
+          ],
+          "Urine": [
+            "Sample Sources",
+            "Colony Morphology ID",
+            "Correlation of Colony Counts",
+            "Correlation of Cultures"
+          ],
+          "Identification Methods": [
+            "Colony Morphology",
+            "Rapid Presumptive ID",
+            "Conventional Biochemical ID",
+            "Commercial Kits",
+            "Automated Methods",
+            "MALDI TOF MS",
+            "Molecular Methods",
+            "Sequencing"
+          ],
+          "Antimicrobial Susceptibility Testing and Antibiotic Resistance": [
+            "Microbroth Dilution",
+            "Disk Diffusion",
+            "Gradient Diffusion",
+            "Phenotypic Resistance",
+            "Mechanisms of Action",
+            "Genetic Determinants",
+            "Intrinsic Resistance Patterns",
+            "Antimicrobials Reporting"
+          ],
+          "MRSA/MSSA, VRE, ESBL/CRE Screening": [
+            "Sample Sources",
+            "Culture Methods",
+            "Molecular Methods"
+          ],
+          "BSL-3 Pathogens and Select Agents": [
+            "Sample Sources",
+            "Colony Morphology ID",
+            "Laboratory Response Network",
+            "Organism Pathogenicity"
+          ]
+        },
+        "Analytic Procedures for Mycobacteriology": {
+          "Mycobacteriology and Nocardia spp.": [
+            "Sample Sources",
+            "Pathogens Diseases",
+            "Major Pathogens",
+            "Common Contaminant",
+            "Less Common Pathogens",
+            "Identification Methods",
+            "Molecular Methods",
+            "M tuberculosis",
+            "MAI M kansasii M marinum",
+            "Rapid Growers",
+            "Broth Microdilution",
+            "Critical Concentration",
+            "Resistance Markers",
+            "Organism pathogenicity"
+          ]
+        },
+        "Analytic Procedures for Virology": {
+          "Virology": [
+            "Sample Sources",
+            "Respiratory",
+            "Vesicles Lesions",
+            "Cervical Cancer",
+            "Meningitis",
+            "Gastroenteritis",
+            "Immunocompromised",
+            "Hepatitis",
+            "HIV",
+            "Other Viruses",
+            "Direct Detection",
+            "Antiviral Agents"
+          ]
+        },
+        "Analytic Procedures for Parasitology": {
+          "Parasitology": [
+            "Sample Sources",
+            "Blood Tissue Protozoa",
+            "Intestinal Urogenital Protozoa",
+            "Intestinal Tissue Helminths",
+            "Brain",
+            "Insects Arthropods",
+            "Additional Parasites",
+            "Micro Macro ID",
+            "Direct Detection",
+            "Culture"
+          ]
+        },
+        "Analytic Procedures for Mycology": {
+          "Mycology": [
+            "Superficial",
+            "Deep Systemic",
+            "Systemic",
+            "Yeast",
+            "Dimorphic Fungi",
+            "Dermatophytes",
+            "Mucorales",
+            "Hyaline Molds",
+            "Dematiaceous Molds",
+            "Pneumocystis Jirovecii",
+            "Microsporidium",
+            "Morphology Growth",
+            "Microscopic ID",
+            "Direct Detection",
+            "Other ID Methods",
+            "Manual Automated",
+            "Antifungal Classes",
+            "Intrinsic Resistance"
+          ]
+        },
+        "Postanalytic Procedures & Laboratory Operations": {
+          "Postanalytic Procedures": [
+            "Immunoglobulin Response",
+            "Principles",
+            "Testing Methods",
+            "Viral Pathogens",
+            "Agents of Encephalitis",
+            "T pallidum B burgdorferi",
+            "Tuberculosis"
+          ]
+        }
+      }
+    },
+    "UA": {
+      "disciplineCode": "UA",
+      "disciplineName": "Urinalysis",
+      "blueprintWeights": {
+        "MLT": {
+          "track": "MLT",
+          "rawLabel": "MLT: Medical Laboratory Technician",
+          "rawValue": "2\u20135%",
+          "minPct": 2.0,
+          "maxPct": 5.0
+        },
+        "MLS": {
+          "track": "MLS",
+          "rawLabel": "MLS: Medical Laboratory Scientist",
+          "rawValue": "2\u20135%",
+          "minPct": 2.0,
+          "maxPct": 5.0
+        }
+      },
+      "totalMappedTopics": 12,
+      "level2Topics": {
+        "Physical": {
+          "Physical": [
+            "Color and Clarity",
+            "Specific Gravity/Osmolality"
+          ]
+        },
+        "Chemical": {
+          "Chemical": [
+            "Reagent Strip",
+            "Confirmatory Tests"
+          ]
+        },
+        "Microscopic": {
+          "Microscopic": [
+            "Cells",
+            "Casts",
+            "Crystals",
+            "Microorganisms",
+            "Contaminants",
+            "Artifacts"
+          ]
+        },
+        "Renal Physiology": {
+          "Renal Physiology": [
+            "Renal Physiology"
+          ]
+        },
+        "Disease States": {
+          "Disease States": [
+            "Disease States"
+          ]
+        }
+      }
+    }
+  },
+  "shards": [
+    {
+      "shardId": "BB_01",
+      "topicCode": "BB_01",
+      "topicName": "Blood Products",
+      "disciplineCode": "BB",
+      "disciplineName": "Blood Banking",
+      "questionCount": 1959,
+      "parquet": {
+        "path": "topics/BB_01.parquet",
+        "bytes": 700210,
+        "sha256": "69a452f4bda445d0820330d92f8a861877cb77402d189dca8485f2e4fdb749e6"
+      },
+      "vectors": {
+        "path": "vectors/BB_01.vec.bin",
+        "bytes": 752256,
+        "sha256": "aceb22f6b892a8d9054b95517c94a0c678c7d9c84bb9e1d8530d4d66a9c5f181"
+      },
+      "ids": {
+        "path": "vectors/BB_01.ids.json",
+        "bytes": 33304,
+        "sha256": "ac9582fe85a337580b59713bf3b7b9f8d20e67907fa467155a13e10f7064b2cd"
+      },
+      "bloomHistogram": {
+        "AN": 490,
+        "AP": 490,
+        "RE": 489,
+        "UN": 490
+      },
+      "difficultyHistogram": {
+        "1": 144,
+        "2": 390,
+        "3": 587,
+        "4": 478,
+        "5": 227,
+        "6": 121,
+        "7": 12
+      },
+      "questionTypeHistogram": {
+        "MC": 1959
+      },
+      "topKeywords": [
+        "blood",
+        "components",
+        "red",
+        "apheresis",
+        "cryoprecipitated",
+        "ahf",
+        "cells",
+        "storage",
+        "expiration",
+        "rbcs",
+        "deglycerolized",
+        "rejuvenated",
+        "unit",
+        "donors",
+        "cell",
+        "irradiated",
+        "products",
+        "donations",
+        "platelet",
+        "plasma",
+        "aabb",
+        "donor",
+        "transportation",
+        "stored",
+        "processing",
+        "frozen",
+        "fda",
+        "platelets",
+        "transfusion",
+        "requirements"
+      ]
+    },
+    {
+      "shardId": "BB_02",
+      "topicCode": "BB_02",
+      "topicName": "Blood Group Systems",
+      "disciplineCode": "BB",
+      "disciplineName": "Blood Banking",
+      "questionCount": 1598,
+      "parquet": {
+        "path": "topics/BB_02.parquet",
+        "bytes": 594259,
+        "sha256": "de98ae95767ee7a4fd4c4be2c0fa1db9f2141e558b362083bf962e4277160b51"
+      },
+      "vectors": {
+        "path": "vectors/BB_02.vec.bin",
+        "bytes": 613632,
+        "sha256": "15951eff742b6e821ad8ba7dd40d8123c51a17e71285c4be0bb8816c4ba09f25"
+      },
+      "ids": {
+        "path": "vectors/BB_02.ids.json",
+        "bytes": 27167,
+        "sha256": "600c1375be5bd4e144dc176c4c43d2a2b1d428ed80eec71ca01bbc4d08994d5d"
+      },
+      "bloomHistogram": {
+        "AN": 400,
+        "AP": 400,
+        "RE": 398,
+        "UN": 400
+      },
+      "difficultyHistogram": {
+        "1": 86,
+        "2": 300,
+        "3": 454,
+        "4": 410,
+        "5": 202,
+        "6": 110,
+        "7": 31,
+        "8": 5
+      },
+      "questionTypeHistogram": {
+        "MC": 1598
+      },
+      "topKeywords": [
+        "biochemistry",
+        "antigens",
+        "blood",
+        "prevalence",
+        "lutheran",
+        "lewis",
+        "kell",
+        "antigen",
+        "transfusion",
+        "immunogenicity",
+        "kidd",
+        "mns",
+        "duffy",
+        "red",
+        "p1pk",
+        "group",
+        "cells",
+        "globosidep",
+        "abo",
+        "genetics",
+        "antibody",
+        "inheritance",
+        "hla",
+        "cell",
+        "mcleod",
+        "groups",
+        "hemolytic",
+        "phenotype",
+        "granulocyte",
+        "specific"
+      ]
+    },
+    {
+      "shardId": "BB_03",
+      "topicCode": "BB_03",
+      "topicName": "Immunology & Physiology",
+      "disciplineCode": "BB",
+      "disciplineName": "Blood Banking",
+      "questionCount": 1880,
+      "parquet": {
+        "path": "topics/BB_03.parquet",
+        "bytes": 685309,
+        "sha256": "7cdf26974b6b11648d0a98a5cffd12ebd1f5223704b8e9bf5918c8fd7feeb969"
+      },
+      "vectors": {
+        "path": "vectors/BB_03.vec.bin",
+        "bytes": 721920,
+        "sha256": "d533e74a4ca3f4f0b5770f7a373f0f966d93081d7ffeb885d7b0af7ffd42136e"
+      },
+      "ids": {
+        "path": "vectors/BB_03.ids.json",
+        "bytes": 31961,
+        "sha256": "eedd95859ef3b55b2224ec2ac5239970645d46e876ef791740df1ea0fede01e8"
+      },
+      "bloomHistogram": {
+        "AN": 470,
+        "AP": 470,
+        "RE": 470,
+        "UN": 470
+      },
+      "difficultyHistogram": {
+        "1": 116,
+        "2": 360,
+        "3": 531,
+        "4": 484,
+        "5": 256,
+        "6": 115,
+        "7": 18
+      },
+      "questionTypeHistogram": {
+        "MC": 1880
+      },
+      "topKeywords": [
+        "immunology",
+        "physiology",
+        "pathophysiology",
+        "blood",
+        "cell",
+        "cells",
+        "red",
+        "hpc",
+        "antiglobulin",
+        "dat",
+        "subclasses",
+        "disorders",
+        "transfusion",
+        "neutropenia",
+        "plt",
+        "maternal",
+        "post-transfusion",
+        "complement",
+        "agglutination",
+        "anemia",
+        "antibody",
+        "genetics",
+        "hemolytic",
+        "scientist",
+        "hemolysis",
+        "negative",
+        "properties",
+        "thrombocytopenia",
+        "survival",
+        "classes"
+      ]
+    },
+    {
+      "shardId": "BB_04",
+      "topicCode": "BB_04",
+      "topicName": "Serologic and Molecular Testing",
+      "disciplineCode": "BB",
+      "disciplineName": "Blood Banking",
+      "questionCount": 1759,
+      "parquet": {
+        "path": "topics/BB_04.parquet",
+        "bytes": 647036,
+        "sha256": "e571e050bd298245f16e45b966e6e6b43b67f4fce54cd7eb16c28f482d200cd8"
+      },
+      "vectors": {
+        "path": "vectors/BB_04.vec.bin",
+        "bytes": 675456,
+        "sha256": "3f26e015930fd86f03a399c6b9d828ac0043e505de2a3af2bf8452cea4125183"
+      },
+      "ids": {
+        "path": "vectors/BB_04.ids.json",
+        "bytes": 29904,
+        "sha256": "e3eb778b4ae2927d0ffebfbcda09b9e807eb9c8770f42ccc374404c64ef56aa9"
+      },
+      "bloomHistogram": {
+        "AN": 440,
+        "AP": 440,
+        "RE": 439,
+        "UN": 440
+      },
+      "difficultyHistogram": {
+        "1": 147,
+        "2": 371,
+        "3": 494,
+        "4": 420,
+        "5": 205,
+        "6": 99,
+        "7": 21,
+        "8": 2
+      },
+      "questionTypeHistogram": {
+        "MC": 1759
+      },
+      "topKeywords": [
+        "special",
+        "reagents",
+        "tests",
+        "blood",
+        "cells",
+        "red",
+        "cell",
+        "antiglobulin",
+        "dat",
+        "grouping",
+        "sera",
+        "antibody",
+        "agglutination",
+        "chloroquine",
+        "immunofluorescence",
+        "adsorptions",
+        "thiol",
+        "platelet",
+        "crossmatch",
+        "scientist",
+        "lectins",
+        "separations",
+        "elutions",
+        "reagent",
+        "diphosphate",
+        "column",
+        "cytotoxicity",
+        "glycine",
+        "titrations",
+        "enhancement"
+      ]
+    },
+    {
+      "shardId": "BB_05",
+      "topicCode": "BB_05",
+      "topicName": "Transfusion Practice",
+      "disciplineCode": "BB",
+      "disciplineName": "Blood Banking",
+      "questionCount": 240,
+      "parquet": {
+        "path": "topics/BB_05.parquet",
+        "bytes": 103309,
+        "sha256": "97515299165ee07243bcc97fed19670fe54c291bfccba68a72549374fd2bb2a3"
+      },
+      "vectors": {
+        "path": "vectors/BB_05.vec.bin",
+        "bytes": 92160,
+        "sha256": "f197992443de5447864a2ea676e1131d4acb449556efabf580bfd67fe828f18f"
+      },
+      "ids": {
+        "path": "vectors/BB_05.ids.json",
+        "bytes": 4081,
+        "sha256": "6df9a3a958699c23df68419b837250f2e0c87e37b473f032b2341f7ba7f75e3d"
+      },
+      "bloomHistogram": {
+        "AN": 60,
+        "AP": 60,
+        "RE": 60,
+        "UN": 60
+      },
+      "difficultyHistogram": {
+        "1": 11,
+        "2": 44,
+        "3": 80,
+        "4": 71,
+        "5": 30,
+        "6": 4
+      },
+      "questionTypeHistogram": {
+        "MC": 240
+      },
+      "topKeywords": [
+        "nonimmunologic",
+        "ttds",
+        "transfusion",
+        "adverse",
+        "immunologic",
+        "effects",
+        "blood",
+        "red",
+        "post-transfusion",
+        "transfusion-associated",
+        "donor",
+        "unit",
+        "cells",
+        "platelet",
+        "acute",
+        "cell",
+        "dat",
+        "hemolysis",
+        "antiglobulin",
+        "reactive",
+        "bacterial",
+        "reaction",
+        "taco",
+        "nat",
+        "units",
+        "does",
+        "negative",
+        "screening",
+        "transfused",
+        "packed"
+      ]
+    },
+    {
+      "shardId": "BB_06",
+      "topicCode": "BB_06",
+      "topicName": "Laboratory Operations",
+      "disciplineCode": "BB",
+      "disciplineName": "Blood Banking",
+      "questionCount": 2357,
+      "parquet": {
+        "path": "topics/BB_06.parquet",
+        "bytes": 886157,
+        "sha256": "1575a1f618f2eacce6ced0dd406028c04bbd01b695f4e313af0085bb90026227"
+      },
+      "vectors": {
+        "path": "vectors/BB_06.vec.bin",
+        "bytes": 905088,
+        "sha256": "b1d5d7246b1442a639aed0bfadc1a77e530e862b0aa6706d8950b2f4dd5edc2e"
+      },
+      "ids": {
+        "path": "vectors/BB_06.ids.json",
+        "bytes": 40070,
+        "sha256": "87146d1b66e161b7d7fa8221bdbbc942d690092d3a683c076a46b38994bcde55"
+      },
+      "bloomHistogram": {
+        "AN": 589,
+        "AP": 590,
+        "RE": 588,
+        "UN": 590
+      },
+      "difficultyHistogram": {
+        "1": 171,
+        "2": 542,
+        "3": 686,
+        "4": 590,
+        "5": 229,
+        "6": 119,
+        "7": 18,
+        "8": 2
+      },
+      "questionTypeHistogram": {
+        "MC": 2357
+      },
+      "topKeywords": [
+        "administration",
+        "blood",
+        "quality",
+        "safety",
+        "instrumentation",
+        "management",
+        "cell",
+        "red",
+        "control",
+        "automated",
+        "cost",
+        "postanalytical",
+        "scientist",
+        "customer",
+        "washer",
+        "irradiator",
+        "service",
+        "bank",
+        "capital",
+        "individualized",
+        "staffing",
+        "inventory",
+        "purchasing",
+        "education",
+        "preanalytical",
+        "training",
+        "technology",
+        "cells",
+        "agglutination",
+        "productivity"
+      ]
+    },
+    {
+      "shardId": "BF_02",
+      "topicCode": "BF_02",
+      "topicName": "Body Fluids",
+      "disciplineCode": "BF",
+      "disciplineName": "Body Fluids",
+      "questionCount": 3949,
+      "parquet": {
+        "path": "topics/BF_02.parquet",
+        "bytes": 1390939,
+        "sha256": "1c608170d0ca19d59e6a4ed34bc0f9dfbe5a11b28289bf92947184296730b3a8"
+      },
+      "vectors": {
+        "path": "vectors/BF_02.vec.bin",
+        "bytes": 1516416,
+        "sha256": "3887f5caa9cdc1e54e0c1a8701b0a5725d148fceb98647143f94d7821c2c3a05"
+      },
+      "ids": {
+        "path": "vectors/BF_02.ids.json",
+        "bytes": 67134,
+        "sha256": "dd1b01fa0244fd6b113f6c9c5590535eadf83b537893a3179a6caa910eaaf525"
+      },
+      "bloomHistogram": {
+        "AN": 990,
+        "AP": 990,
+        "RE": 979,
+        "UN": 990
+      },
+      "difficultyHistogram": {
+        "1": 258,
+        "2": 762,
+        "3": 1079,
+        "4": 978,
+        "5": 545,
+        "6": 266,
+        "7": 57,
+        "8": 4
+      },
+      "questionTypeHistogram": {
+        "MC": 3949
+      },
+      "topKeywords": [
+        "semen",
+        "serous",
+        "fluid",
+        "vaginal",
+        "amniotic",
+        "physiology",
+        "states",
+        "bal",
+        "synovial",
+        "cerebrospinal",
+        "disease",
+        "microscopic",
+        "analysis",
+        "chemical",
+        "collection",
+        "physical",
+        "handling",
+        "secretions",
+        "feces",
+        "pleural",
+        "alveolar",
+        "effusion",
+        "lavage",
+        "fecal",
+        "scientist",
+        "bronchoalveolar",
+        "transudate",
+        "csf",
+        "bacterial",
+        "glucose"
+      ]
+    },
+    {
+      "shardId": "CH_01",
+      "topicCode": "CH_01",
+      "topicName": "General Chemistry",
+      "disciplineCode": "CH",
+      "disciplineName": "Clinical Chemistry",
+      "questionCount": 1796,
+      "parquet": {
+        "path": "topics/CH_01.parquet",
+        "bytes": 611256,
+        "sha256": "ff8a5b719b5f26bc9899effe057dbf74176edd5b029f1bb0085a7d4adeac5f4c"
+      },
+      "vectors": {
+        "path": "vectors/CH_01.vec.bin",
+        "bytes": 689664,
+        "sha256": "8b5acb080c17bc5ec4e3c1d1f6ec3d7ea3cd4f2829641c8cf232f703fa53fbea"
+      },
+      "ids": {
+        "path": "vectors/CH_01.ids.json",
+        "bytes": 30533,
+        "sha256": "d064b0e3ed9c78c1a756c22e31dd829315ad388fd535a3324dc4feb364467669"
+      },
+      "bloomHistogram": {
+        "AN": 450,
+        "AP": 450,
+        "RE": 446,
+        "UN": 450
+      },
+      "difficultyHistogram": {
+        "1": 131,
+        "2": 350,
+        "3": 518,
+        "4": 406,
+        "5": 253,
+        "6": 112,
+        "7": 26
+      },
+      "questionTypeHistogram": {
+        "MC": 1796
+      },
+      "topKeywords": [
+        "carbohydrates",
+        "derivatives",
+        "glucose",
+        "precautions",
+        "special",
+        "heme",
+        "lipids",
+        "physiology",
+        "correlation",
+        "metabolic",
+        "cholesterol",
+        "fasting",
+        "serum",
+        "bilirubin",
+        "properties",
+        "apolipoprotein",
+        "iron",
+        "lipoprotein",
+        "disease",
+        "glycated",
+        "interpretation",
+        "principles",
+        "hba1c",
+        "plasma",
+        "ldl-c",
+        "ldl",
+        "total",
+        "friedewald",
+        "triglycerides",
+        "tolerance"
+      ]
+    },
+    {
+      "shardId": "CH_02",
+      "topicCode": "CH_02",
+      "topicName": "Proteins & Enzymes",
+      "disciplineCode": "CH",
+      "disciplineName": "Clinical Chemistry",
+      "questionCount": 1160,
+      "parquet": {
+        "path": "topics/CH_02.parquet",
+        "bytes": 427360,
+        "sha256": "fef1765615862931a12941faa4ebc7c730fd27d43313db511af40b7cac30980f"
+      },
+      "vectors": {
+        "path": "vectors/CH_02.vec.bin",
+        "bytes": 445440,
+        "sha256": "50926491eec81eb120476ac911beb548c1b137ccfdf5a606c2ceadda41e4266e"
+      },
+      "ids": {
+        "path": "vectors/CH_02.ids.json",
+        "bytes": 19721,
+        "sha256": "e32cc6a483317924ba6b7b78483a326e8d3c0f289cda22346b9e4ffe42abf5fb"
+      },
+      "bloomHistogram": {
+        "AN": 290,
+        "AP": 290,
+        "RE": 290,
+        "UN": 290
+      },
+      "difficultyHistogram": {
+        "1": 75,
+        "2": 206,
+        "3": 336,
+        "4": 305,
+        "5": 156,
+        "6": 75,
+        "7": 7
+      },
+      "questionTypeHistogram": {
+        "MC": 1160
+      },
+      "topKeywords": [
+        "nitrogen-containing",
+        "compounds",
+        "other",
+        "proteins",
+        "clearances",
+        "enzymes",
+        "precautions",
+        "special",
+        "physiology",
+        "serum",
+        "correlation",
+        "disease",
+        "creatinine",
+        "properties",
+        "metabolic",
+        "principles",
+        "interpretation",
+        "amylase",
+        "ast",
+        "alt",
+        "alp",
+        "acute",
+        "ck-mb",
+        "enzyme",
+        "creatine",
+        "ammonia",
+        "phosphatase",
+        "lipase",
+        "aminotransferase",
+        "urine"
+      ]
+    },
+    {
+      "shardId": "CH_03",
+      "topicCode": "CH_03",
+      "topicName": "Acid-Base, Blood Gases & Electrolytes",
+      "disciplineCode": "CH",
+      "disciplineName": "Clinical Chemistry",
+      "questionCount": 1271,
+      "parquet": {
+        "path": "topics/CH_03.parquet",
+        "bytes": 428827,
+        "sha256": "dce8fb12ec1eb3e5568b2d5680e3d6121cec99af8fc4c27a63497ce5db01299d"
+      },
+      "vectors": {
+        "path": "vectors/CH_03.vec.bin",
+        "bytes": 488064,
+        "sha256": "5062d1d80cadf9bb670a45bbcbc8fb44430bd8b0aa2e07fdd3f31457190a61ea"
+      },
+      "ids": {
+        "path": "vectors/CH_03.ids.json",
+        "bytes": 21608,
+        "sha256": "5eb8e06a56af7cc5efc2866a182aa8e8dbfb85ce1990a64b0626f5ee00a0e989"
+      },
+      "bloomHistogram": {
+        "AN": 320,
+        "AP": 317,
+        "RE": 314,
+        "UN": 320
+      },
+      "difficultyHistogram": {
+        "1": 111,
+        "2": 246,
+        "3": 338,
+        "4": 271,
+        "5": 177,
+        "6": 92,
+        "7": 32,
+        "8": 4
+      },
+      "questionTypeHistogram": {
+        "MC": 1271
+      },
+      "topKeywords": [
+        "electrolytes",
+        "acid-base",
+        "gases",
+        "sup",
+        "blood",
+        "sub",
+        "determinations",
+        "cosub2",
+        "mmol",
+        "including",
+        "hasselbach",
+        "henderson",
+        "hsup",
+        "gap",
+        "anion",
+        "hcosub3",
+        "subsup",
+        "precautions",
+        "physiology",
+        "tibc",
+        "gas",
+        "serum",
+        "correlation",
+        "arterial",
+        "electrode",
+        "pco2",
+        "disease",
+        "principles",
+        "interpretation",
+        "bicarbonate"
+      ]
+    },
+    {
+      "shardId": "CH_04",
+      "topicCode": "CH_04",
+      "topicName": "Special Chemistry",
+      "disciplineCode": "CH",
+      "disciplineName": "Clinical Chemistry",
+      "questionCount": 2279,
+      "parquet": {
+        "path": "topics/CH_04.parquet",
+        "bytes": 850900,
+        "sha256": "e99da1e67816e5e8762d2254a222127af6e7d507cdff88fe817677d5c6d70a08"
+      },
+      "vectors": {
+        "path": "vectors/CH_04.vec.bin",
+        "bytes": 875136,
+        "sha256": "ddf681a2c8c0eb1d276bef1423804ddaa0e21b1ab508cbdf6643464743ed1560"
+      },
+      "ids": {
+        "path": "vectors/CH_04.ids.json",
+        "bytes": 38744,
+        "sha256": "c94b489d29ac2694694edfca3a27b1e7ffbff7ebd9590a29376c512656e7a975"
+      },
+      "bloomHistogram": {
+        "AN": 570,
+        "AP": 570,
+        "RE": 569,
+        "UN": 570
+      },
+      "difficultyHistogram": {
+        "1": 181,
+        "2": 409,
+        "3": 665,
+        "4": 505,
+        "5": 316,
+        "6": 156,
+        "7": 44,
+        "8": 3
+      },
+      "questionTypeHistogram": {
+        "MC": 2279
+      },
+      "topKeywords": [
+        "endocrinology",
+        "toxicology",
+        "vitamins",
+        "drug",
+        "therapeutic",
+        "monitoring",
+        "precautions",
+        "nutrition",
+        "digoxin",
+        "serum",
+        "correlation",
+        "phenytoin",
+        "principles",
+        "cardioactive",
+        "disease",
+        "interpretation",
+        "scientist",
+        "cortisol",
+        "specimen",
+        "immunosuppressants",
+        "toxic",
+        "antidepressants",
+        "excretion",
+        "hormone",
+        "trough",
+        "metabolic",
+        "analgesics",
+        "metabolism",
+        "vitamin",
+        "physiology"
+      ]
+    },
+    {
+      "shardId": "HE_01",
+      "topicCode": "HE_01",
+      "topicName": "Physiology",
+      "disciplineCode": "HE",
+      "disciplineName": "Hematology",
+      "questionCount": 718,
+      "parquet": {
+        "path": "topics/HE_01.parquet",
+        "bytes": 263161,
+        "sha256": "670c9753d5b62f8e1cd0e165515ff23ef5ae04e1ffaeb4c7de3870dd0171b74f"
+      },
+      "vectors": {
+        "path": "vectors/HE_01.vec.bin",
+        "bytes": 275712,
+        "sha256": "da599a504462d94ee432c18c256d5f52255637079232dd7795d3d7be6f6f4842"
+      },
+      "ids": {
+        "path": "vectors/HE_01.ids.json",
+        "bytes": 12207,
+        "sha256": "e04d3e3f9d7e88e41c46ed054bf370f0a5e418ed1cce89a4feedce80b5c79d32"
+      },
+      "bloomHistogram": {
+        "AN": 180,
+        "AP": 180,
+        "RE": 178,
+        "UN": 180
+      },
+      "difficultyHistogram": {
+        "1": 61,
+        "2": 161,
+        "3": 219,
+        "4": 169,
+        "5": 70,
+        "6": 31,
+        "7": 7
+      },
+      "questionTypeHistogram": {
+        "MC": 718
+      },
+      "topKeywords": [
+        "platelets",
+        "leukocytes",
+        "erythrocytes",
+        "platelet",
+        "destruction",
+        "production",
+        "function",
+        "count",
+        "blood",
+        "marrow",
+        "physiological",
+        "peripheral",
+        "mpv",
+        "splenic",
+        "cell",
+        "thrombopoietin",
+        "circulating",
+        "absolute",
+        "bone",
+        "does",
+        "scientist",
+        "reticulocyte",
+        "neutrophil",
+        "mature",
+        "granules",
+        "cells",
+        "reference",
+        "red",
+        "smear",
+        "adult"
+      ]
+    },
+    {
+      "shardId": "HE_02",
+      "topicCode": "HE_02",
+      "topicName": "Disease States",
+      "disciplineCode": "HE",
+      "disciplineName": "Hematology",
+      "questionCount": 2374,
+      "parquet": {
+        "path": "topics/HE_02.parquet",
+        "bytes": 851011,
+        "sha256": "8113e48812aaec48489ad7169ff0de8b0a72976c7ae5be8c49d062dc5952e8b8"
+      },
+      "vectors": {
+        "path": "vectors/HE_02.vec.bin",
+        "bytes": 911616,
+        "sha256": "db9f3040d9278c76b2c94ebb37d6ed8fbf38dc1e15bef9f361ebb70a757c1f68"
+      },
+      "ids": {
+        "path": "vectors/HE_02.ids.json",
+        "bytes": 40359,
+        "sha256": "ab0a4916c8a634eb3bed04eeff3f5a233134377e17f4eced546ecc666169582f"
+      },
+      "bloomHistogram": {
+        "AN": 595,
+        "AP": 596,
+        "RE": 588,
+        "UN": 595
+      },
+      "difficultyHistogram": {
+        "1": 146,
+        "2": 447,
+        "3": 713,
+        "4": 659,
+        "5": 279,
+        "6": 113,
+        "7": 17
+      },
+      "questionTypeHistogram": {
+        "MC": 2374
+      },
+      "topKeywords": [
+        "erythrocytes",
+        "platelets",
+        "leukocytes",
+        "classification",
+        "cell",
+        "chronic",
+        "nonmegaloblastic",
+        "sideroblastic",
+        "glanzmann",
+        "lymphoid",
+        "thrombocytosis",
+        "iron",
+        "anemia",
+        "porphyria",
+        "acute",
+        "erythrocytosis",
+        "platelet",
+        "thalassemias",
+        "blood",
+        "bernard",
+        "soulier",
+        "myelodysplastic",
+        "hypoproliferative",
+        "hereditary",
+        "megaloblastic",
+        "willebrand",
+        "pseudo",
+        "von",
+        "myeloproliferative",
+        "aml"
+      ]
+    },
+    {
+      "shardId": "HE_03",
+      "topicCode": "HE_03",
+      "topicName": "Laboratory Testing",
+      "disciplineCode": "HE",
+      "disciplineName": "Hematology",
+      "questionCount": 1837,
+      "parquet": {
+        "path": "topics/HE_03.parquet",
+        "bytes": 653612,
+        "sha256": "f60d9a91e473ed1cffd9920915e96eddf2df358b2069a0a6612472c8824687bc"
+      },
+      "vectors": {
+        "path": "vectors/HE_03.vec.bin",
+        "bytes": 705408,
+        "sha256": "18a1d6dbaa067904ac54e3bb4464e3bc35c2e0ca763ec50b94d6d491a6f1581d"
+      },
+      "ids": {
+        "path": "vectors/HE_03.ids.json",
+        "bytes": 31230,
+        "sha256": "1e9cd93ae813f2f140f803ebdcaacf8fb48df650cb0f34b4bbae9ed527aace92"
+      },
+      "bloomHistogram": {
+        "AN": 460,
+        "AP": 460,
+        "RE": 457,
+        "UN": 460
+      },
+      "difficultyHistogram": {
+        "1": 122,
+        "2": 374,
+        "3": 496,
+        "4": 479,
+        "5": 244,
+        "6": 114,
+        "7": 8
+      },
+      "questionTypeHistogram": {
+        "MC": 1837
+      },
+      "topKeywords": [
+        "heinz",
+        "hemoglobin",
+        "cytogenetic",
+        "immunophenotyping",
+        "jak2",
+        "g6pd",
+        "special",
+        "cell",
+        "esr",
+        "stains",
+        "hematocrit",
+        "cytometry",
+        "retics",
+        "flow",
+        "pnh",
+        "hplc",
+        "abl1",
+        "blood",
+        "sickle",
+        "bcr",
+        "subsets",
+        "lymphoma",
+        "leukemia",
+        "body",
+        "indices",
+        "solubility",
+        "counts",
+        "scientist",
+        "manual",
+        "recurring"
+      ]
+    },
+    {
+      "shardId": "HE_04",
+      "topicCode": "HE_04",
+      "topicName": "Hemostasis",
+      "disciplineCode": "HE",
+      "disciplineName": "Hematology",
+      "questionCount": 2320,
+      "parquet": {
+        "path": "topics/HE_04.parquet",
+        "bytes": 802195,
+        "sha256": "b505120a60d828697d64b764327dc674effd37f4358a2b237f33521be4205431"
+      },
+      "vectors": {
+        "path": "vectors/HE_04.vec.bin",
+        "bytes": 890880,
+        "sha256": "00d2bb3b652d893ab32d594817faf78c2741a9144cab1f44e71c7bb71d6a8b12"
+      },
+      "ids": {
+        "path": "vectors/HE_04.ids.json",
+        "bytes": 39441,
+        "sha256": "04cfa73cb2627e93f95025e1e59242ebcb8b5b1f4ee8da172c8984e9de3bea52"
+      },
+      "bloomHistogram": {
+        "AN": 580,
+        "AP": 580,
+        "RE": 580,
+        "UN": 580
+      },
+      "difficultyHistogram": {
+        "1": 156,
+        "2": 406,
+        "3": 607,
+        "4": 534,
+        "5": 359,
+        "6": 206,
+        "7": 47,
+        "8": 5
+      },
+      "questionTypeHistogram": {
+        "MC": 2320
+      },
+      "topKeywords": [
+        "determinations",
+        "factor",
+        "thrombin",
+        "aptt",
+        "fibrinolytic",
+        "coagulation",
+        "protein",
+        "platelet",
+        "fibrinogen",
+        "leiden",
+        "assays",
+        "seconds",
+        "antiphospholipids",
+        "thrombophilia",
+        "anti",
+        "thromboelastography",
+        "dic",
+        "willebrand",
+        "states",
+        "von",
+        "plasma",
+        "disease",
+        "heparin",
+        "inhibitors",
+        "d-dimer",
+        "inr",
+        "viii",
+        "mixing",
+        "inhibitor",
+        "citrate"
+      ]
+    },
+    {
+      "shardId": "HE_05",
+      "topicCode": "HE_05",
+      "topicName": "Laboratory Operations",
+      "disciplineCode": "HE",
+      "disciplineName": "Hematology",
+      "questionCount": 2995,
+      "parquet": {
+        "path": "topics/HE_05.parquet",
+        "bytes": 1111876,
+        "sha256": "a0a4e7b66753c0de9be3012c6294a1a733943ce40368cfbfe1cee20e4110e60a"
+      },
+      "vectors": {
+        "path": "vectors/HE_05.vec.bin",
+        "bytes": 1150080,
+        "sha256": "04496d2a092669566b594f0c3f3075fe870e366792bb296ae78b87d4cef68ce3"
+      },
+      "ids": {
+        "path": "vectors/HE_05.ids.json",
+        "bytes": 50916,
+        "sha256": "102315c21f233ebaf9dd311d6cd5d499e41b7597d7f4d549be55c89781ecf19c"
+      },
+      "bloomHistogram": {
+        "AN": 749,
+        "AP": 750,
+        "RE": 746,
+        "UN": 750
+      },
+      "difficultyHistogram": {
+        "1": 202,
+        "2": 667,
+        "3": 901,
+        "4": 723,
+        "5": 322,
+        "6": 157,
+        "7": 23
+      },
+      "questionTypeHistogram": {
+        "MC": 2995
+      },
+      "topKeywords": [
+        "instrumentation",
+        "quality",
+        "mathematics",
+        "administration",
+        "safety",
+        "cost",
+        "control",
+        "scientist",
+        "normality",
+        "microscopes",
+        "automated",
+        "productivity",
+        "staffing",
+        "molarity",
+        "standard",
+        "capital",
+        "individualized",
+        "customer",
+        "postanalytical",
+        "hematology",
+        "discipline",
+        "reimbursement",
+        "digital",
+        "management",
+        "preanalytical",
+        "counters",
+        "care",
+        "analyzers",
+        "transportation",
+        "blood"
+      ]
+    },
+    {
+      "shardId": "IM_01",
+      "topicCode": "IM_01",
+      "topicName": "Principles of Immunology",
+      "disciplineCode": "IM",
+      "disciplineName": "Clinical Immunology",
+      "questionCount": 880,
+      "parquet": {
+        "path": "topics/IM_01.parquet",
+        "bytes": 333332,
+        "sha256": "6da6ac665f69cf37fef68d7e6e48e226b1ba820d2f4564405b1d1e02189d9938"
+      },
+      "vectors": {
+        "path": "vectors/IM_01.vec.bin",
+        "bytes": 337920,
+        "sha256": "c88c3dd5043ebdf3f16838a06c37269aa693cd4063b3e278811e1977014a1665"
+      },
+      "ids": {
+        "path": "vectors/IM_01.ids.json",
+        "bytes": 14961,
+        "sha256": "e5c873e3ad68075abe75809d866c79548d8f0cc40d1b29857c9cc4a97c6361e2"
+      },
+      "bloomHistogram": {
+        "AN": 220,
+        "AP": 220,
+        "RE": 220,
+        "UN": 220
+      },
+      "difficultyHistogram": {
+        "1": 52,
+        "2": 162,
+        "3": 231,
+        "4": 218,
+        "5": 121,
+        "6": 77,
+        "7": 17,
+        "8": 2
+      },
+      "questionTypeHistogram": {
+        "MC": 880
+      },
+      "topKeywords": [
+        "biologic",
+        "antigen-antibody",
+        "subclasses",
+        "immunoglobulins",
+        "complement",
+        "interactions",
+        "physiology",
+        "immunoglobulin",
+        "properties",
+        "immune",
+        "principles",
+        "igg",
+        "genetics",
+        "cells",
+        "classes",
+        "macrophages",
+        "pathway",
+        "igm",
+        "methods",
+        "secondary",
+        "serum",
+        "response",
+        "mechanisms",
+        "structure",
+        "physical",
+        "subclass",
+        "antibody",
+        "ch50",
+        "agglutination",
+        "scientist"
+      ]
+    },
+    {
+      "shardId": "IM_02",
+      "topicCode": "IM_02",
+      "topicName": "Diseases of the Immune System",
+      "disciplineCode": "IM",
+      "disciplineName": "Clinical Immunology",
+      "questionCount": 480,
+      "parquet": {
+        "path": "topics/IM_02.parquet",
+        "bytes": 203665,
+        "sha256": "f935ee0bd5801dac69e008a6dae3e4f233e466646109e00ac500907f9a203684"
+      },
+      "vectors": {
+        "path": "vectors/IM_02.vec.bin",
+        "bytes": 184320,
+        "sha256": "6ad16cedac319ce001eb9219f630e2a9b6ac263052216efb629905a73e04a8e3"
+      },
+      "ids": {
+        "path": "vectors/IM_02.ids.json",
+        "bytes": 8161,
+        "sha256": "1a5da8264ff38d5b51822c5789fd63b5f054dc3a8a33087bf77e7254589ff24e"
+      },
+      "bloomHistogram": {
+        "AN": 120,
+        "AP": 120,
+        "RE": 120,
+        "UN": 120
+      },
+      "difficultyHistogram": {
+        "1": 28,
+        "2": 87,
+        "3": 149,
+        "4": 126,
+        "5": 57,
+        "6": 29,
+        "7": 4
+      },
+      "questionTypeHistogram": {
+        "MC": 480
+      },
+      "topKeywords": [
+        "autoimmunity",
+        "gammopathies",
+        "immunoproliferative",
+        "immunodeficiency",
+        "hereditary",
+        "monoclonal",
+        "iii",
+        "organ",
+        "systemic",
+        "acquired",
+        "hypersensitivity",
+        "specific",
+        "diseases",
+        "myeloma",
+        "syndrome",
+        "induration",
+        "serum",
+        "cd4",
+        "disease",
+        "lupus",
+        "blood",
+        "iga",
+        "celiac",
+        "rheumatoid",
+        "scientist",
+        "differentiate",
+        "tuberculin",
+        "waldenstr",
+        "interpret",
+        "cells"
+      ]
+    },
+    {
+      "shardId": "LO_01",
+      "topicCode": "LO_01",
+      "topicName": "Laboratory Operations",
+      "disciplineCode": "LO",
+      "disciplineName": "Laboratory Operations",
+      "questionCount": 2136,
+      "parquet": {
+        "path": "topics/LO_01.parquet",
+        "bytes": 803358,
+        "sha256": "de70df7f625c796e9679297c27eabf1f92b0ed492af603c68e85f2a61795fd98"
+      },
+      "vectors": {
+        "path": "vectors/LO_01.vec.bin",
+        "bytes": 820224,
+        "sha256": "d6520b98f2f0e65df2c1064aea74766b588e37669fc0194fadf7b3e53319ae43"
+      },
+      "ids": {
+        "path": "vectors/LO_01.ids.json",
+        "bytes": 36313,
+        "sha256": "e86538c87e898d49e178ae816542ebbb8712a2e100ce4dc5a18f935ffdbc1719"
+      },
+      "bloomHistogram": {
+        "AN": 534,
+        "AP": 535,
+        "RE": 532,
+        "UN": 535
+      },
+      "difficultyHistogram": {
+        "1": 174,
+        "2": 462,
+        "3": 629,
+        "4": 516,
+        "5": 228,
+        "6": 101,
+        "7": 26
+      },
+      "questionTypeHistogram": {
+        "MC": 2136
+      },
+      "topKeywords": [
+        "instrumentation",
+        "methodology",
+        "practices",
+        "automated",
+        "manual",
+        "mathematics",
+        "programs",
+        "quality",
+        "molarity",
+        "photometry",
+        "processors",
+        "electrochemistry",
+        "normality",
+        "principles",
+        "nephelometry",
+        "transportation",
+        "fluorometry",
+        "standard",
+        "scientist",
+        "median",
+        "osmometry",
+        "spectrometry",
+        "ppe",
+        "packaging",
+        "confidence",
+        "control",
+        "chromatography",
+        "predictive",
+        "troubleshooting",
+        "mean"
+      ]
+    },
+    {
+      "shardId": "MB_01",
+      "topicCode": "MB_01",
+      "topicName": "Molecular Science",
+      "disciplineCode": "MB",
+      "disciplineName": "Molecular Biology",
+      "questionCount": 759,
+      "parquet": {
+        "path": "topics/MB_01.parquet",
+        "bytes": 269892,
+        "sha256": "b1442ff2205262636024fef1e17b268711c0f806cbf06be9c80096d29d17e310"
+      },
+      "vectors": {
+        "path": "vectors/MB_01.vec.bin",
+        "bytes": 291456,
+        "sha256": "5b0c96edd844b83fb3519c43da21d31d9a51dd050e90d22cdd3cdc206282ba22"
+      },
+      "ids": {
+        "path": "vectors/MB_01.ids.json",
+        "bytes": 12904,
+        "sha256": "bca7e9fcd16b6c135757b200fa6d1ab178cf18af5cdbe069f066e85ee1f14cc3"
+      },
+      "bloomHistogram": {
+        "AN": 190,
+        "AP": 190,
+        "RE": 189,
+        "UN": 190
+      },
+      "difficultyHistogram": {
+        "1": 9,
+        "2": 94,
+        "3": 154,
+        "4": 215,
+        "5": 147,
+        "6": 114,
+        "7": 25,
+        "8": 1
+      },
+      "questionTypeHistogram": {
+        "MC": 759
+      },
+      "topKeywords": [
+        "theory",
+        "dna",
+        "rna",
+        "exonucleases",
+        "structure",
+        "basic",
+        "endo",
+        "molecular",
+        "acid",
+        "nucleic",
+        "rranscriptase",
+        "introns",
+        "splicing",
+        "extrachromosomal",
+        "replication",
+        "unnumbered",
+        "translation",
+        "chemistry",
+        "ligase",
+        "exons",
+        "biochemical",
+        "bases",
+        "reagents",
+        "chromosome",
+        "sugars",
+        "eukaryotic",
+        "human",
+        "protein",
+        "transcription",
+        "mutations"
+      ]
+    },
+    {
+      "shardId": "MB_02",
+      "topicCode": "MB_02",
+      "topicName": "Molecular Techniques",
+      "disciplineCode": "MB",
+      "disciplineName": "Molecular Biology",
+      "questionCount": 899,
+      "parquet": {
+        "path": "topics/MB_02.parquet",
+        "bytes": 356342,
+        "sha256": "9a97f41649e4d8e6bb0a6a32eb616058a002b344cb05705ba9619802828ce5c7"
+      },
+      "vectors": {
+        "path": "vectors/MB_02.vec.bin",
+        "bytes": 345216,
+        "sha256": "c2ed6a44480cff131a234d474b9c1e565c34c7083cdacc45f329a418be339294"
+      },
+      "ids": {
+        "path": "vectors/MB_02.ids.json",
+        "bytes": 15284,
+        "sha256": "afde9c2679a069783e6886168a4370640633fbd0ef19cae742b638b00848ed84"
+      },
+      "bloomHistogram": {
+        "AN": 225,
+        "AP": 225,
+        "RE": 224,
+        "UN": 225
+      },
+      "difficultyHistogram": {
+        "1": 7,
+        "2": 97,
+        "3": 210,
+        "4": 258,
+        "5": 177,
+        "6": 118,
+        "7": 30,
+        "8": 2
+      },
+      "questionTypeHistogram": {
+        "MC": 899
+      },
+      "topKeywords": [
+        "nucleic",
+        "sequencing",
+        "other",
+        "mlst",
+        "hybridization",
+        "amplification",
+        "acid",
+        "probe",
+        "techniques",
+        "mlpa",
+        "probing",
+        "detection",
+        "ish",
+        "bioinformatics",
+        "multi",
+        "ligation",
+        "situ",
+        "sanger",
+        "oligonucleotides",
+        "separation",
+        "blotting",
+        "array",
+        "epigenetic",
+        "pcr",
+        "locus",
+        "methods",
+        "multiplex",
+        "purification",
+        "optimization",
+        "scientist"
+      ]
+    },
+    {
+      "shardId": "MB_03",
+      "topicCode": "MB_03",
+      "topicName": "Applications of Molecular Testing",
+      "disciplineCode": "MB",
+      "disciplineName": "Molecular Biology",
+      "questionCount": 640,
+      "parquet": {
+        "path": "topics/MB_03.parquet",
+        "bytes": 254962,
+        "sha256": "66f55656892048f81f74189af3589bf66a73126125aa450b06709c729569f907"
+      },
+      "vectors": {
+        "path": "vectors/MB_03.vec.bin",
+        "bytes": 245760,
+        "sha256": "305741fe147fdc260ab01ae7d609c62f6fafea106c01a7d21dca5cefdf01901b"
+      },
+      "ids": {
+        "path": "vectors/MB_03.ids.json",
+        "bytes": 10881,
+        "sha256": "a874ed1a6f95fa16faf41d83a74fe731c63932c113487148200dcf9b639d051b"
+      },
+      "bloomHistogram": {
+        "AN": 160,
+        "AP": 160,
+        "RE": 160,
+        "UN": 160
+      },
+      "difficultyHistogram": {
+        "1": 4,
+        "2": 68,
+        "3": 135,
+        "4": 176,
+        "5": 142,
+        "6": 99,
+        "7": 15,
+        "8": 1
+      },
+      "questionTypeHistogram": {
+        "MC": 640
+      },
+      "topKeywords": [
+        "disorders",
+        "genetics",
+        "pharmacogenomics",
+        "trinucleotide",
+        "lymphomas",
+        "characterization",
+        "genotypic",
+        "coagulopathies",
+        "tumors",
+        "gene",
+        "epigenetic",
+        "oncology",
+        "leukemias",
+        "histocompatibility",
+        "engraftment",
+        "mitochondrial",
+        "hemoglobinopathies",
+        "analysis",
+        "cancer",
+        "other",
+        "dna",
+        "syndromes",
+        "disease",
+        "molecular",
+        "infectious",
+        "hereditary",
+        "amplification",
+        "repeat",
+        "qualitative",
+        "pcr"
+      ]
+    },
+    {
+      "shardId": "MB_04",
+      "topicCode": "MB_04",
+      "topicName": "Laboratory Operations",
+      "disciplineCode": "MB",
+      "disciplineName": "Molecular Biology",
+      "questionCount": 697,
+      "parquet": {
+        "path": "topics/MB_04.parquet",
+        "bytes": 289333,
+        "sha256": "d93cd730ef62c7af5fc8ea427ff8a8eae048d61ce2b1d327f7e16547fc3aeb85"
+      },
+      "vectors": {
+        "path": "vectors/MB_04.vec.bin",
+        "bytes": 267648,
+        "sha256": "58f5c41a4f58a9f211c2e58696fbb13d648accd98000d2fd61f62e2629264d74"
+      },
+      "ids": {
+        "path": "vectors/MB_04.ids.json",
+        "bytes": 11850,
+        "sha256": "fc071155fadb98d6c2bb718bea45a2391a8ccc9affd2950da5955ad3056f1236"
+      },
+      "bloomHistogram": {
+        "AN": 173,
+        "AP": 175,
+        "RE": 174,
+        "UN": 175
+      },
+      "difficultyHistogram": {
+        "1": 3,
+        "2": 77,
+        "3": 151,
+        "4": 198,
+        "5": 147,
+        "6": 105,
+        "7": 15,
+        "8": 1
+      },
+      "questionTypeHistogram": {
+        "MC": 697
+      },
+      "topKeywords": [
+        "administration",
+        "regulations",
+        "assurance",
+        "cost",
+        "reimbursement",
+        "quality",
+        "assay",
+        "molecular",
+        "education",
+        "scientist",
+        "continuing",
+        "competency",
+        "equipment",
+        "proficiency",
+        "control",
+        "capital",
+        "intra",
+        "pcr",
+        "productivity",
+        "amplification",
+        "interdepartmental",
+        "relations",
+        "disciplinary",
+        "analysis",
+        "personnel",
+        "purchasing",
+        "contamination",
+        "staffing",
+        "validation",
+        "motivation"
+      ]
+    },
+    {
+      "shardId": "MI_01",
+      "topicCode": "MI_01",
+      "topicName": "Preanalytic Procedures",
+      "disciplineCode": "MI",
+      "disciplineName": "Clinical Microbiology",
+      "questionCount": 2439,
+      "parquet": {
+        "path": "topics/MI_01.parquet",
+        "bytes": 904303,
+        "sha256": "9251edb8376b8c3888415088d32a32e921572319e002ba13e19640d77fc1ec24"
+      },
+      "vectors": {
+        "path": "vectors/MI_01.vec.bin",
+        "bytes": 936576,
+        "sha256": "7eb6918adf7f2b71b16074c0d6f61602c108dcab6880b2bb3af5ba590df88288"
+      },
+      "ids": {
+        "path": "vectors/MI_01.ids.json",
+        "bytes": 41464,
+        "sha256": "93c1d5ac4aea3084ee5b22c70f205578272fd3024c133ae7bd18e30c4077c57c"
+      },
+      "bloomHistogram": {
+        "AN": 609,
+        "AP": 610,
+        "RE": 610,
+        "UN": 610
+      },
+      "difficultyHistogram": {
+        "1": 145,
+        "2": 495,
+        "3": 720,
+        "4": 606,
+        "5": 310,
+        "6": 128,
+        "7": 34,
+        "8": 1
+      },
+      "questionTypeHistogram": {
+        "MC": 2439
+      },
+      "topKeywords": [
+        "specimen",
+        "processing",
+        "trichrome",
+        "culture",
+        "stains",
+        "transport",
+        "agar",
+        "acridine",
+        "blood",
+        "collection",
+        "plating",
+        "orange",
+        "fast",
+        "homogenization",
+        "sputum",
+        "scientist",
+        "fastidious",
+        "modified",
+        "atmosphere",
+        "semiquantitative",
+        "sterile",
+        "prioritization",
+        "giemsa",
+        "mycobacteria",
+        "cabinet",
+        "calcofluor",
+        "gram",
+        "media",
+        "biosafety",
+        "acid"
+      ]
+    },
+    {
+      "shardId": "MI_02",
+      "topicCode": "MI_02",
+      "topicName": "Analytic Procedures for Bacteriology",
+      "disciplineCode": "MI",
+      "disciplineName": "Clinical Microbiology",
+      "questionCount": 5975,
+      "parquet": {
+        "path": "topics/MI_02.parquet",
+        "bytes": 2208041,
+        "sha256": "c0a886de0e057adbf5776ce25be54a4534cc0fd316549b5d16b9c72846debc30"
+      },
+      "vectors": {
+        "path": "vectors/MI_02.vec.bin",
+        "bytes": 2294400,
+        "sha256": "ccf8e7be5fb956db143a8db18d5f962fbe6a7a0b0aedbfcae53f8dae8c938096"
+      },
+      "ids": {
+        "path": "vectors/MI_02.ids.json",
+        "bytes": 101576,
+        "sha256": "16f98a1185aace11ae7b966d9f78fa91c12bcd62593490285f7dd8e6f6b1d93f"
+      },
+      "bloomHistogram": {
+        "AN": 1495,
+        "AP": 1495,
+        "RE": 1491,
+        "UN": 1494
+      },
+      "difficultyHistogram": {
+        "1": 349,
+        "2": 1145,
+        "3": 1800,
+        "4": 1542,
+        "5": 712,
+        "6": 351,
+        "7": 70,
+        "8": 6
+      },
+      "questionTypeHistogram": {
+        "MC": 5975
+      },
+      "topKeywords": [
+        "pathogenicity",
+        "colony",
+        "methods",
+        "organism",
+        "sources",
+        "culture",
+        "agar",
+        "bone",
+        "indigenous",
+        "blood",
+        "resistance",
+        "respiratory",
+        "sample",
+        "molecular",
+        "soft",
+        "disk",
+        "morphology",
+        "susceptibility",
+        "cerebrospinal",
+        "antimicrobial",
+        "skin",
+        "streptococcus",
+        "staphylococcus",
+        "flora",
+        "scientist",
+        "fluid",
+        "diffusion",
+        "marrow",
+        "colonies",
+        "identification"
+      ]
+    },
+    {
+      "shardId": "MI_03",
+      "topicCode": "MI_03",
+      "topicName": "Mycobacteriology and Nocardia",
+      "disciplineCode": "MI",
+      "disciplineName": "Clinical Microbiology",
+      "questionCount": 1118,
+      "parquet": {
+        "path": "topics/MI_03.parquet",
+        "bytes": 404814,
+        "sha256": "c92e57a8ab7c611ac1a8be3a53e8683990fe8dd7ec851a2ee01e0f78b83b06b4"
+      },
+      "vectors": {
+        "path": "vectors/MI_03.vec.bin",
+        "bytes": 429312,
+        "sha256": "9e1c5c78c3b7a9453a8a64c7e0441b46a4dd844068f677e4d40d02996f7fe66c"
+      },
+      "ids": {
+        "path": "vectors/MI_03.ids.json",
+        "bytes": 19007,
+        "sha256": "266a74b2aef00afa88e7672c5d3016fb6fa22db5e42bbd7c071618401e1c2a9f"
+      },
+      "bloomHistogram": {
+        "AN": 280,
+        "AP": 280,
+        "RE": 278,
+        "UN": 280
+      },
+      "difficultyHistogram": {
+        "1": 65,
+        "2": 197,
+        "3": 319,
+        "4": 293,
+        "5": 141,
+        "6": 82,
+        "7": 20,
+        "8": 1
+      },
+      "questionTypeHistogram": {
+        "MC": 1118
+      },
+      "topKeywords": [
+        "spp",
+        "nocardia",
+        "mycobacteriology",
+        "mycobacterium",
+        "marinum",
+        "microdilution",
+        "kansasii",
+        "pathogens",
+        "tuberculosis",
+        "mai",
+        "growers",
+        "acid-fast",
+        "broth",
+        "mycobacterial",
+        "resistance",
+        "methods",
+        "pathogenicity",
+        "common",
+        "sputum",
+        "organism",
+        "diseases",
+        "mycobacteria",
+        "scientist",
+        "gordonae",
+        "contaminant",
+        "sources",
+        "abscessus",
+        "identification",
+        "molecular",
+        "bacilli"
+      ]
+    },
+    {
+      "shardId": "MI_04",
+      "topicCode": "MI_04",
+      "topicName": "Virology",
+      "disciplineCode": "MI",
+      "disciplineName": "Clinical Microbiology",
+      "questionCount": 799,
+      "parquet": {
+        "path": "topics/MI_04.parquet",
+        "bytes": 315276,
+        "sha256": "51dcdc3f6964d03502f76eefb91d9f356cb462a94aa87c1bb76044a89faa54a1"
+      },
+      "vectors": {
+        "path": "vectors/MI_04.vec.bin",
+        "bytes": 306816,
+        "sha256": "4537a8b1105ad46eb23957e4a6f83b93f935df56f7b1eee55b43bab891e76d94"
+      },
+      "ids": {
+        "path": "vectors/MI_04.ids.json",
+        "bytes": 13584,
+        "sha256": "a6c3060602f8c81dd548ac09a34dc2276dc9c63bca5a2bd20b4fd4c12ac7334c"
+      },
+      "bloomHistogram": {
+        "AN": 200,
+        "AP": 200,
+        "RE": 199,
+        "UN": 200
+      },
+      "difficultyHistogram": {
+        "1": 58,
+        "2": 171,
+        "3": 223,
+        "4": 197,
+        "5": 88,
+        "6": 53,
+        "7": 9
+      },
+      "questionTypeHistogram": {
+        "MC": 799
+      },
+      "topKeywords": [
+        "virology",
+        "viral",
+        "gastroenteritis",
+        "vesicles",
+        "viruses",
+        "cervical",
+        "antiviral",
+        "cancer",
+        "hepatitis",
+        "meningitis",
+        "respiratory",
+        "virus",
+        "immunocompromised",
+        "lesions",
+        "hiv",
+        "sources",
+        "other",
+        "detection",
+        "direct",
+        "scientist",
+        "pcr",
+        "sample",
+        "specimen",
+        "agents",
+        "load",
+        "amplification",
+        "molecular",
+        "rotavirus",
+        "acute",
+        "control"
+      ]
+    },
+    {
+      "shardId": "MI_05",
+      "topicCode": "MI_05",
+      "topicName": "Parasitology",
+      "disciplineCode": "MI",
+      "disciplineName": "Clinical Microbiology",
+      "questionCount": 759,
+      "parquet": {
+        "path": "topics/MI_05.parquet",
+        "bytes": 286835,
+        "sha256": "edca9e5220f4f91ac1f4ab05138586428ad6419c52e354cf7abf2de0448eadf3"
+      },
+      "vectors": {
+        "path": "vectors/MI_05.vec.bin",
+        "bytes": 291456,
+        "sha256": "2ecfcb185da3a3d28252baacc1428fa529711f38bfc1e8f7d6de63ee5729719d"
+      },
+      "ids": {
+        "path": "vectors/MI_05.ids.json",
+        "bytes": 12904,
+        "sha256": "852cd580e9591f0527ef20eef19789a114f8a5de011a4e88784b10cde8f42587"
+      },
+      "bloomHistogram": {
+        "AN": 190,
+        "AP": 190,
+        "RE": 189,
+        "UN": 190
+      },
+      "difficultyHistogram": {
+        "1": 43,
+        "2": 150,
+        "3": 237,
+        "4": 225,
+        "5": 77,
+        "6": 27
+      },
+      "questionTypeHistogram": {
+        "MC": 759
+      },
+      "topKeywords": [
+        "parasitology",
+        "protozoa",
+        "insects",
+        "arthropods",
+        "helminths",
+        "parasites",
+        "intestinal",
+        "macro",
+        "micro",
+        "stool",
+        "blood",
+        "tissue",
+        "urogenital",
+        "brain",
+        "culture",
+        "sources",
+        "additional",
+        "strongyloides",
+        "parasite",
+        "direct",
+        "plasmodium",
+        "detection",
+        "scientist",
+        "larvae",
+        "sample",
+        "parasitemia",
+        "trophozoites",
+        "ova",
+        "stercoralis",
+        "trichomonas"
+      ]
+    },
+    {
+      "shardId": "MI_06",
+      "topicCode": "MI_06",
+      "topicName": "Mycology",
+      "disciplineCode": "MI",
+      "disciplineName": "Clinical Microbiology",
+      "questionCount": 1398,
+      "parquet": {
+        "path": "topics/MI_06.parquet",
+        "bytes": 499779,
+        "sha256": "877b008e2142387f6fa5b754bc9ffe3c449505f96cbbb146cfd7761bcd524567"
+      },
+      "vectors": {
+        "path": "vectors/MI_06.vec.bin",
+        "bytes": 536832,
+        "sha256": "6e5a65c99060e49795343ed91bdd40bd5ba49ca0330bfa4de892bb7dbce82142"
+      },
+      "ids": {
+        "path": "vectors/MI_06.ids.json",
+        "bytes": 23767,
+        "sha256": "0dcff27c59e40c2fa8b4e644e052abc23d12e253b9fbf80953b628680cbe0e86"
+      },
+      "bloomHistogram": {
+        "AN": 350,
+        "AP": 350,
+        "RE": 348,
+        "UN": 350
+      },
+      "difficultyHistogram": {
+        "1": 69,
+        "2": 256,
+        "3": 409,
+        "4": 368,
+        "5": 180,
+        "6": 101,
+        "7": 14,
+        "8": 1
+      },
+      "questionTypeHistogram": {
+        "MC": 1398
+      },
+      "topKeywords": [
+        "mycology",
+        "molds",
+        "antifungal",
+        "dermatophytes",
+        "dematiaceous",
+        "microsporidium",
+        "fungal",
+        "pneumocystis",
+        "yeast",
+        "jirovecii",
+        "mucorales",
+        "mold",
+        "growth",
+        "dimorphic",
+        "fungi",
+        "candida",
+        "hyaline",
+        "agar",
+        "superficial",
+        "microscopic",
+        "systemic",
+        "microdilution",
+        "hyphae",
+        "resistance",
+        "fluconazole",
+        "intrinsic",
+        "trichophyton",
+        "scientist",
+        "histoplasma",
+        "dermatophyte"
+      ]
+    },
+    {
+      "shardId": "MI_07",
+      "topicCode": "MI_07",
+      "topicName": "Serology",
+      "disciplineCode": "MI",
+      "disciplineName": "Clinical Microbiology",
+      "questionCount": 518,
+      "parquet": {
+        "path": "topics/MI_07.parquet",
+        "bytes": 207983,
+        "sha256": "c0d5581d065687b39ad887823ac4a5145f82218d876d767641ccbf91ade4e917"
+      },
+      "vectors": {
+        "path": "vectors/MI_07.vec.bin",
+        "bytes": 198912,
+        "sha256": "7df8d8a08eb7334b5c83754e4ddfbebd92e88c2729ee029a5b8b42fb90a35660"
+      },
+      "ids": {
+        "path": "vectors/MI_07.ids.json",
+        "bytes": 8807,
+        "sha256": "c8246f19f8b11a06d496025b7c813fb83d5775da52b7baf328c5dd2a0114c34d"
+      },
+      "bloomHistogram": {
+        "AN": 129,
+        "AP": 130,
+        "RE": 129,
+        "UN": 130
+      },
+      "difficultyHistogram": {
+        "1": 24,
+        "2": 90,
+        "3": 154,
+        "4": 134,
+        "5": 84,
+        "6": 30,
+        "7": 2
+      },
+      "questionTypeHistogram": {
+        "MC": 518
+      },
+      "topKeywords": [
+        "postanalytic",
+        "burgdorferi",
+        "procedures",
+        "encephalitis",
+        "pallidum",
+        "tuberculosis",
+        "viral",
+        "pathogens",
+        "methods",
+        "igm",
+        "western",
+        "lyme",
+        "principles",
+        "borrelia",
+        "agents",
+        "blot",
+        "igg",
+        "immunoglobulin",
+        "rpr",
+        "antibody",
+        "serum",
+        "titer",
+        "scientist",
+        "syphilis",
+        "positive",
+        "infection",
+        "acute",
+        "response",
+        "negative",
+        "virus"
+      ]
+    },
+    {
+      "shardId": "UA_01",
+      "topicCode": "UA_01",
+      "topicName": "Urinalysis",
+      "disciplineCode": "UA",
+      "disciplineName": "Urinalysis",
+      "questionCount": 2020,
+      "parquet": {
+        "path": "topics/UA_01.parquet",
+        "bytes": 663489,
+        "sha256": "af6900b595fc3d570caa90948297e20e10f5024187c5f8be7a59ca2a3cd25f87"
+      },
+      "vectors": {
+        "path": "vectors/UA_01.vec.bin",
+        "bytes": 775680,
+        "sha256": "889688e2324de040f2b4e2d63551a29d08641668fb78a26db8134dbe2bc93ea6"
+      },
+      "ids": {
+        "path": "vectors/UA_01.ids.json",
+        "bytes": 34341,
+        "sha256": "e56a67ee7a754f10559b509028510ae568918b43b3d952e307805929cef35bf4"
+      },
+      "bloomHistogram": {
+        "AN": 493,
+        "AP": 510,
+        "RE": 508,
+        "UN": 509
+      },
+      "difficultyHistogram": {
+        "1": 110,
+        "2": 486,
+        "3": 663,
+        "4": 414,
+        "5": 190,
+        "6": 99,
+        "7": 41,
+        "8": 17
+      },
+      "questionTypeHistogram": {
+        "MC": 2020
+      },
+      "topKeywords": [
+        "casts",
+        "urine",
+        "gravity",
+        "microscopic",
+        "clarity",
+        "osmolality",
+        "specific",
+        "cells",
+        "strip",
+        "microorganisms",
+        "contaminants",
+        "reagent",
+        "chemical",
+        "renal",
+        "refractometer",
+        "color",
+        "confirmatory",
+        "physical",
+        "artifacts",
+        "cast",
+        "sediment",
+        "dipstick",
+        "tests",
+        "physiology",
+        "tubular",
+        "urinary",
+        "hpf",
+        "protein",
+        "negative",
+        "uromodulin"
+      ]
+    }
+  ],
+  "subsetTags": [
+    "A0_EE-A0",
+    "A1_EE-A1",
+    "A2_RV-BB",
+    "A3_RV-CH-IM",
+    "A4_RV-HE",
+    "A5_RV-MI",
+    "A6_RV-MB-UA-BF-LO",
+    "A7_EE-A2",
+    "A8_EE-A3",
+    "A9_EE-A4",
+    "Archive_old",
+    "Core_Pool",
+    "old/A1_EE-A1",
+    "old/A2_RV-BB",
+    "old/A3_RV-CH-IM",
+    "old/A4_RV-HE",
+    "old/A5_RV-MI",
+    "old/A6_RV-MB-UA-BF-LO",
+    "old/A7_EE-A2",
+    "old/A8_EE-A3",
+    "old/A9_EE-A4"
+  ],
+  "parseSummary": {
+    "files_scanned": 1648,
+    "files_skipped_by_topic_filter": 0,
+    "raw_blocks_seen": 75125,
+    "unique_questions": 52009,
+    "duplicates_merged": 23029,
+    "warnings_count": 87
+  }
+}

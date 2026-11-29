@@ -1,0 +1,437 @@
+[
+  {
+    "file": "BB/BB_01/BB_01-Blood-Products_MC_RE.md",
+    "block_label": "Question 72",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "BB/BB_02/BB_02-Blood-Group-Systems_MC_RE.md",
+    "block_label": "Question 82",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "CH/CH_01/CH_01-General-Chemistry_MC_RE.md",
+    "block_label": "Question 143",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "CH/CH_03/CH_03-Acid-Base-Blood-Gases-Electrolytes_MC_AP.md",
+    "block_label": "Question 71",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "CH/CH_03/CH_03-Acid-Base-Blood-Gases-Electrolytes_MC_AP.md",
+    "block_label": "Question 72",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "CH/CH_03/CH_03-Acid-Base-Blood-Gases-Electrolytes_MC_AP.md",
+    "block_label": "Question 73",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "CH/CH_03/CH_03-Acid-Base-Blood-Gases-Electrolytes_MC_RE.md",
+    "block_label": "Question 72",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "CH/CH_03/CH_03-Acid-Base-Blood-Gases-Electrolytes_MC_RE.md",
+    "block_label": "Question 75",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "CH/CH_03/CH_03-Acid-Base-Blood-Gases-Electrolytes_MC_RE.md",
+    "block_label": "Question 77",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "CH/CH_03/CH_03-Acid-Base-Blood-Gases-Electrolytes_MC_RE.md",
+    "block_label": "Question 80",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "HE/HE_02/HE_02-Disease-States_MC_RE.md",
+    "block_label": "Question 12",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "HE/HE_02/HE_02-Disease-States_MC_RE.md",
+    "block_label": "Question 243",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "HE/HE_02/HE_02-Disease-States_MC_RE.md",
+    "block_label": "Question 252",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "HE/HE_03/HE_03-Laboratory-Testing_MC_RE.md",
+    "block_label": "Question 162",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "HE/HE_05/HE_05-Laboratory-Operations_MC_RE.md",
+    "block_label": "Question 102",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "HE/HE_05/HE_05-Laboratory-Operations_MC_RE.md",
+    "block_label": "Question 113",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "LO/LO_01/LO_01-Laboratory-Operations_MC_AN.md",
+    "block_label": "Question 4",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "LO/LO_01/LO_01-Laboratory-Operations_MC_RE.md",
+    "block_label": "Question 122",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "MB/MB_01/MB_01-Molecular-Science_MC_RE.md",
+    "block_label": "Question 104",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "MB/MB_02/MB_02-Molecular-Techniques_MC_RE.md",
+    "block_label": "Question 12",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "MB/MB_04/MB_04-Laboratory-Operations_MC_AN.md",
+    "block_label": "Question 44",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "MB/MB_04/MB_04-Laboratory-Operations_MC_AN.md",
+    "block_label": "Question 127",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "MB/MB_04/MB_04-Laboratory-Operations_MC_RE.md",
+    "block_label": "Question 142",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "MI/MI_01/MI_01-Preanalytic-Procedures_MC_AN.md",
+    "block_label": "Question 13",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "MI/MI_02/MI_02-Analytic-Procedures-for-Bacteriology_MC_RE.md",
+    "block_label": "Question 102",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "MI/MI_02/MI_02-Analytic-Procedures-for-Bacteriology_MC_UN.md",
+    "block_label": "Question 516",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "MI/MI_03/MI_03-Mycobacteriology-and-Nocardia_MC_RE.md",
+    "block_label": "Question 82",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "MI/MI_06/MI_06-Mycology_MC_RE.md",
+    "block_label": "Question 113",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "MI/MI_07/MI_07-Serology_MC_RE.md",
+    "block_label": "Question 2",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "UABF/UABF_01/UABF_01-Urinalysis_MC_RE.md",
+    "block_label": "Question 2",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "UABF/UABF_02/UABF_02-Body-Fluids_MC_RE.md",
+    "block_label": "Question 12",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "UABF/UABF_02/UABF_02-Body-Fluids_MC_RE.md",
+    "block_label": "Question 33",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "UABF/UABF_02/UABF_02-Body-Fluids_MC_RE.md",
+    "block_label": "Question 52",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "UABF/UABF_02/UABF_02-Body-Fluids_MC_RE.md",
+    "block_label": "Question 122",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "UABF/UABF_02/UABF_02-Body-Fluids_MC_RE.md",
+    "block_label": "Question 152",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "UABF/UABF_02/UABF_02-Body-Fluids_MC_RE.md",
+    "block_label": "Question 343",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "UABF/UABF_02/UABF_02-Body-Fluids_MC_RE.md",
+    "block_label": "Question 442",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "A1_EE-A1/HE/md/Q060_HE_02-Disease-States_RE_Set.md",
+    "block_label": "Variant 2 (Candidate Question)",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "A1_EE-A1/LO/md/Q096_LO_01-Laboratory-Operations_AN_Set.md",
+    "block_label": "Variant 1 (Candidate Question)",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "A6_RV-MB-UA-BF-LO/BF/md/Q040_UABF_02-Body-Fluids_RE_Set.md",
+    "block_label": "Variant 6 (Candidate Question)",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "A6_RV-MB-UA-BF-LO/MB/md/Q026_MB_02-Molecular-Techniques_RE_Set.md",
+    "block_label": "Variant 12 (Candidate Question)",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "A8_EE-A3/CH/md/Q011_CH_03-Acid-Base-Blood-Gases-Electrolytes_AP_Set.md",
+    "block_label": "Variant 9 (Candidate Question)",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "A8_EE-A3/MI/md/Q061_MI_01-Preanalytic-Procedures_AN_Set.md",
+    "block_label": "Variant 1 (Candidate Question)",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "A8_EE-A3/UA/md/Q090_UABF_01-Urinalysis_RE_Set.md",
+    "block_label": "Variant 1 (Candidate Question)",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "A9_EE-A4/CH/md/Q008_CH_03-Acid-Base-Blood-Gases-Electrolytes_AP_Set.md",
+    "block_label": "Variant 9 (Candidate Question)",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "A9_EE-A4/CH/md/Q008_CH_03-Acid-Base-Blood-Gases-Electrolytes_AP_Set.md",
+    "block_label": "Variant 10 (Candidate Question)",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/BB/BB_02/BB_02-Blood-Group-Systems_MC_RE.md",
+    "block_label": "Question 72",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/BB/BB_04/BB_04-Serologic-Molecular-Testing_MC_RE.md",
+    "block_label": "Question 78",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/BB/BB_06/BB_06-Laboratory-Operations_MC_AN.md",
+    "block_label": "Question 38",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "old/BB/BB_06/BB_06-Laboratory-Operations_MC_RE.md",
+    "block_label": "Question 92",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "old/BB/BB_06/BB_06-Laboratory-Operations_MC_RE.md",
+    "block_label": "Question 133",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/BB/BB_06/BB_06-Laboratory-Operations_MC_RE.md",
+    "block_label": "Question 223",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/CH/CH_01/CH_01-General-Chemistry_MC_RE.md",
+    "block_label": "Question 78",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/CH/CH_03/CH_03-Acid-Base-Blood-Gases-Electrolytes_MC_RE.md",
+    "block_label": "Question 87",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/CH/CH_03/CH_03-Acid-Base-Blood-Gases-Electrolytes_MC_RE.md",
+    "block_label": "Question 90",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/HE/HE_01/HE_01-Physiology_MC_RE.md",
+    "block_label": "Question 42",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/HE/HE_02/HE_02-Disease-States_MC_RE.md",
+    "block_label": "Question 32",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/HE/HE_02/HE_02-Disease-States_MC_RE.md",
+    "block_label": "Question 157",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/HE/HE_02/HE_02-Disease-States_MC_RE.md",
+    "block_label": "Question 287",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/HE/HE_03/HE_03-Laboratory-Testing_MC_RE.md",
+    "block_label": "Question 162",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/HE/HE_04/HE_04-Hemostasis_MC_RE.md",
+    "block_label": "Question 232",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "old/HE/HE_05/HE_05-Laboratory-Operations_MC_AN.md",
+    "block_label": "Question 286",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "old/HE/HE_05/HE_05-Laboratory-Operations_MC_RE.md",
+    "block_label": "Question 163",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/HE/HE_05/HE_05-Laboratory-Operations_MC_RE.md",
+    "block_label": "Question 212",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/LO/LO_01/LO_01-Laboratory-Operations_MC_RE.md",
+    "block_label": "Question 12",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/LO/LO_01/LO_01-Laboratory-Operations_MC_RE.md",
+    "block_label": "Question 172",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/MB/MB_01/MB_01-Molecular-Science_MC_RE.md",
+    "block_label": "Question 104",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/MB/MB_02/MB_02-Molecular-Techniques_MC_RE.md",
+    "block_label": "Question 12",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/MB/MB_04/MB_04-Laboratory-Operations_MC_AN.md",
+    "block_label": "Question 44",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "old/MB/MB_04/MB_04-Laboratory-Operations_MC_AN.md",
+    "block_label": "Question 127",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "old/MB/MB_04/MB_04-Laboratory-Operations_MC_RE.md",
+    "block_label": "Question 142",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/MI/MI_02/MI_02-Analytic-Procedures-for-Bacteriology_MC_RE.md",
+    "block_label": "Question 11",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "old/MI/MI_02/MI_02-Analytic-Procedures-for-Bacteriology_MC_RE.md",
+    "block_label": "Question 194",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/MI/MI_02/MI_02-Analytic-Procedures-for-Bacteriology_MC_RE.md",
+    "block_label": "Question 502",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/MI/MI_03/MI_03-Mycobacteriology-and-Nocardia_MC_RE.md",
+    "block_label": "Question 102",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/MI/MI_04/MI_04-Virology_MC_RE.md",
+    "block_label": "Question 27",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/MI/MI_05/MI_05-Parasitology_MC_RE.md",
+    "block_label": "Question 12",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/MI/MI_06/MI_06-Mycology_MC_RE.md",
+    "block_label": "Question 22",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/MI/MI_07/MI_07-Serology_MC_AN.md",
+    "block_label": "Question 14",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "old/UABF/UABF_02/UABF_02-Body-Fluids_MC_RE.md",
+    "block_label": "Question 79",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/UABF/UABF_02/UABF_02-Body-Fluids_MC_RE.md",
+    "block_label": "Question 193",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/UABF/UABF_02/UABF_02-Body-Fluids_MC_RE.md",
+    "block_label": "Question 309",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/A5_RV-MI/MI/md/Q025_MI_07-Serology_AN_Set.md",
+    "block_label": "Variant 14 (Candidate Question)",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "old/A5_RV-MI/MI/md/Q050_MI_02-Analytic-Procedures-for-Bacteriology_RE_Set.md",
+    "block_label": "Variant 2 (Candidate Question)",
+    "reason": "MC block has 0 correct options (expected 1)"
+  },
+  {
+    "file": "old/A6_RV-MB-UA-BF-LO/MB/md/Q026_MB_02-Molecular-Techniques_RE_Set.md",
+    "block_label": "Variant 12 (Candidate Question)",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/A9_EE-A4/HE/md/Q057_HE_02-Disease-States_RE_Set.md",
+    "block_label": "Variant 6 (Candidate Question)",
+    "reason": "MC block has 2 correct options (expected 1)"
+  },
+  {
+    "file": "old/A9_EE-A4/LO/md/Q100_LO_01-Laboratory-Operations_RE_Set.md",
+    "block_label": "Variant 3 (Candidate Question)",
+    "reason": "MC block has 2 correct options (expected 1)"
+  }
+]
